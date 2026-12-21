@@ -1,0 +1,70 @@
+{
+ "content": {
+  "items": [
+   {
+    "id": "skill-1",
+    "title": "Software Architecture",
+    "meta": "مهارة من برنامج 2027",
+    "body": "معمارية البرمجيات: حدود الأنظمة، أنماط التكامل، قرارات ADR، قابلية التوسع."
+   },
+   {
+    "id": "skill-2",
+    "title": "Harness Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "الإطار حول النموذج: حالة وذاكرة وأدوات وhooks أمان. تمرين الفيديو منجز في بياناتك."
+   },
+   {
+    "id": "skill-3",
+    "title": "Agentic Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "وكلاء يبادرون وينفذون مهام متعددة الخطوات مع إشراف بشري."
+   },
+   {
+    "id": "skill-4",
+    "title": "Automation Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "أتمتة سير العمل: n8n والجدولة وإعادة المحاولة والموافقات."
+   },
+   {
+    "id": "skill-5",
+    "title": "Specification Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "مواصفات قابلة للتنفيذ والتحقق: Spec Kit وOpenSpec."
+   },
+   {
+    "id": "skill-6",
+    "title": "Context Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "إدارة السياق والذاكرة والاسترجاع بـembeddings."
+   },
+   {
+    "id": "skill-7",
+    "title": "Quality & Verification Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "اختبارات وتقييم وبوابات نجاح قبل الشحن."
+   },
+   {
+    "id": "skill-8",
+    "title": "Security Engineering",
+    "meta": "مهارة من برنامج 2027",
+    "body": "أقل امتياز، hooks قبل التنفيذ، حماية الأسرار."
+   },
+   {
+    "id": "skill-9",
+    "title": "Claude Academy",
+    "meta": "مهارة من برنامج 2027",
+    "body": "خمسة مسارات: AI Fluency، Claude Code، Agents وMCP، Claude API، Teams/Admins."
+   }
+  ]
+ },
+ "state": {
+  "done": {
+   "skill-2": true
+  },
+  "notes": {},
+  "settings": {
+   "ui-motion": "on",
+   "ui-sound": "on"
+  }
+ }
+}
