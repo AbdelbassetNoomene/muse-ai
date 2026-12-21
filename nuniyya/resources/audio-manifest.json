@@ -1,1 +1,59 @@
-{"files":[{"name":"noneyah_01.mp3","size_mb":19.3,"url":"https://archive.org/download/noneyah_06/noneyah_01.mp3","verses":"1-1044"},{"name":"noneyah_02.mp3","size_mb":21.4,"url":"https://archive.org/download/noneyah_06/noneyah_02.mp3","verses":"1045-2158"},{"name":"noneyah_03.mp3","size_mb":15.4,"url":"https://archive.org/download/noneyah_06/noneyah_03.mp3","verses":"2159-2962"},{"name":"noneyah_04.mp3","size_mb":21.5,"url":"https://archive.org/download/noneyah_06/noneyah_04.mp3","verses":"2963-4064"},{"name":"noneyah_05.mp3","size_mb":32.9,"url":"https://archive.org/download/noneyah_06/noneyah_05.mp3","verses":"4065-4914"},{"name":"noneyah_06.mp3","size_mb":36.9,"url":"https://archive.org/download/noneyah_06/noneyah_06.mp3","verses":"4915-5821"}],"note":"ملفات MP3 ليست داخل مستودع GitHub: مجموعها نحو 147MB وهي ملفات ثنائية، وGitHub يرفض دفعها بهذه الطريقة. شغّل download-audio.sh أو download-audio.ps1 لتنزيلها محلياً أو على الخادم إلى public/audio، أو اترك المشغّل يبثّها مباشرة من archive.org كما هو مضبوط في data/seed.json.","source":"https://archive.org/details/noneyah_06","title":"شرح نونية ابن القيم — صوتيات طه الفهد","total_size_mb":147.4}
+{
+ "files": [
+  {
+   "name": "noneyah_01.mp3",
+   "size_mb": 19.3,
+   "url": "https://archive.org/download/noneyah_06/noneyah_01.mp3",
+   "verses": "1-1044"
+  },
+  {
+   "name": "noneyah_02.mp3",
+   "size_mb": 21.4,
+   "url": "https://archive.org/download/noneyah_06/noneyah_02.mp3",
+   "verses": "1045-2158"
+  },
+  {
+   "name": "noneyah_03.mp3",
+   "size_mb": 15.4,
+   "url": "https://archive.org/download/noneyah_06/noneyah_03.mp3",
+   "verses": "2159-2962"
+  },
+  {
+   "name": "noneyah_04.mp3",
+   "size_mb": 21.5,
+   "url": "https://archive.org/download/noneyah_06/noneyah_04.mp3",
+   "verses": "2963-4064"
+  },
+  {
+   "name": "noneyah_05.mp3",
+   "size_mb": 32.9,
+   "url": "https://archive.org/download/noneyah_06/noneyah_05.mp3",
+   "verses": "4065-4914"
+  },
+  {
+   "name": "noneyah_06.mp3",
+   "size_mb": 36.9,
+   "url": "https://archive.org/download/noneyah_06/noneyah_06.mp3",
+   "verses": "4915-5821"
+  }
+ ],
+ "note": "الملفات الستة ومقاطع الدروس الـ209 ليست داخل مستودع GitHub لأن أداة الدفع تقبل نص UTF-8 فقط. المقاطع صغيرة (متوسط نحو 713KB) وتُنتج محلياً بـdownload-audio.sh ثم split-audio.sh، أو يبث المشغّل من archive.org كما في data/seed.json.",
+ "source": "https://archive.org/details/noneyah_06",
+ "title": "شرح نونية ابن القيم — صوتيات طه الفهد",
+ "total_size_mb": 147.4,
+ "lessons": {
+  "count": 209,
+  "path": "public/audio/lessons/lesson-001.mp3 ... lesson-209.mp3",
+  "total_mb": 145.6,
+  "avg_kb": 713,
+  "min_kb": 39,
+  "max_kb": 1168,
+  "boundaries": "تقريبية تناسبية بنطاق أبيات كل درس داخل جزئه، كما في نسخة Muse؛ مقدمة الجزء الأول 27.5 ثانية بإزاحة متناقصة، الدرس الأول 1-27 ممدود 10 ثوانٍ والثاني يبدأ 28 مؤخراً 10 ثوانٍ",
+  "in_github": false,
+  "why_not_in_github": "أداة الدفع المتاحة (GitHub MCP push_files) تقبل ملفات نصية UTF-8 فقط وترفض الثنائي حتى لو كان صغيراً؛ اختُبر مقطع واحد ورُفض قبل الدفع. البديل: download-audio.sh ثم split-audio.sh يعيدان إنتاج المقاطع على أي جهاز/خادم، أو Git LFS / GitHub Releases بإعداد من الحساب.",
+  "regenerate": [
+   "bash download-audio.sh",
+   "bash split-audio.sh"
+  ]
+ }
+}
