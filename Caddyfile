@@ -1,0 +1,18 @@
+# نشر على خادم بنطاق خاص: وجّه DNS لكل نطاق فرعي إلى IP الخادم،
+# ثم عرّف المتغيرات وشغّل Caddy (يجلب شهادات HTTPS وحده).
+# مثال: DOMAIN_SITES=sites.example.com caddy run
+{$DOMAIN_SITES} {
+	reverse_proxy localhost:8080
+}
+{$DOMAIN_TRAINING} {
+	reverse_proxy localhost:3101
+}
+{$DOMAIN_NUNIYYA} {
+	reverse_proxy localhost:3102
+}
+{$DOMAIN_COMMAND_CENTER} {
+	reverse_proxy localhost:3103
+}
+{$DOMAIN_DAILY_TECH} {
+	reverse_proxy localhost:3104
+}

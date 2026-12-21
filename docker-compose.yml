@@ -1,0 +1,61 @@
+# تشغيل كل مواقع muse-ai دفعة واحدة: 7 مواقع ثابتة + 4 تطبيقات
+# محلياً:  docker compose up --build -d   ثم افتح http://localhost:8080
+# إيقاف:   docker compose down            (البيانات تبقى في volumes)
+services:
+  sites:
+    image: nginx:alpine
+    ports:
+      - "${SITES_PORT:-8080}:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html:ro
+      - ./free-deploy:/usr/share/nginx/html/free-deploy:ro
+      - ./animation-reference:/usr/share/nginx/html/animation-reference:ro
+      - ./ai-fluency:/usr/share/nginx/html/ai-fluency:ro
+      - ./odoo-zero-to-hero:/usr/share/nginx/html/odoo-zero-to-hero:ro
+      - ./spec-frameworks:/usr/share/nginx/html/spec-frameworks:ro
+      - ./my-project-workspace:/usr/share/nginx/html/my-project-workspace:ro
+      - ./french-game-4th:/usr/share/nginx/html/french-game-4th:ro
+    restart: unless-stopped
+    mem_limit: 128m
+
+  training-2027:
+    build: ./training-2027
+    ports:
+      - "${TRAINING_PORT:-3101}:3000"
+    volumes:
+      - training-data:/app/data
+    restart: unless-stopped
+    mem_limit: 256m
+
+  nuniyya:
+    build: ./nuniyya
+    ports:
+      - "${NUNIYYA_PORT:-3102}:3000"
+    volumes:
+      - nuniyya-data:/app/data
+    restart: unless-stopped
+    mem_limit: 256m
+
+  command-center:
+    build: ./command-center
+    ports:
+      - "${COMMAND_CENTER_PORT:-3103}:3000"
+    volumes:
+      - command-center-data:/app/data
+    restart: unless-stopped
+    mem_limit: 256m
+
+  daily-tech-report:
+    build: ./daily-tech-report
+    ports:
+      - "${DAILY_TECH_PORT:-3104}:3000"
+    volumes:
+      - daily-tech-data:/app/data
+    restart: unless-stopped
+    mem_limit: 256m
+
+volumes:
+  training-data:
+  nuniyya-data:
+  command-center-data:
+  daily-tech-data:
