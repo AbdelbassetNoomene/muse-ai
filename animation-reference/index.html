@@ -678,6 +678,30 @@ button,input,select,textarea{font-family:var(--font-cairo)}
 .card[data-fam="sysdesign"] .demo{background:#0a1128}
 .card[data-fam="sysdesign"] .replay{width:44px;height:44px;min-height:44px;
   background:rgba(10,17,40,.85);border-color:rgba(125,211,252,.55);color:#7dd3fc}
+/* featured 3D system-design scene */
+.sd3d{position:relative;border-radius:22px;overflow:hidden;margin:0 0 26px;
+  background:radial-gradient(120% 140% at 80% 0%,rgba(34,211,238,.22),transparent 55%),
+    radial-gradient(100% 120% at 5% 100%,rgba(167,139,250,.20),transparent 55%),
+    linear-gradient(150deg,#0d1836,#0a1128 55%,#0b1430);
+  border:1.5px solid rgba(125,211,252,.45);
+  box-shadow:0 24px 55px rgba(4,10,30,.45)}
+.sd3d-stage{position:relative;height:380px;cursor:grab;touch-action:pan-y}
+.sd3d-stage:active{cursor:grabbing}
+.sd3d-stage canvas{display:block}
+.sd3d-head{position:absolute;top:14px;inset-inline-start:18px;z-index:3;pointer-events:none;max-width:78%}
+.sd3d-head h3{color:#fff;font-size:1.18rem;line-height:1.5;margin:0;
+  text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.sd3d-head p{color:#b9cbe4;font-size:.92rem;margin:4px 0 0;line-height:1.65}
+.sd3d-badge{display:inline-block;background:#e8ff47;color:#141a05;font-weight:800;
+  font-size:.78rem;border-radius:999px;padding:2px 12px;margin-bottom:7px}
+.sd3d-hud{position:absolute;bottom:12px;inset-inline:14px;z-index:3;
+  display:flex;gap:8px;flex-wrap:wrap;align-items:center;pointer-events:none}
+.sd3d-stat{background:rgba(10,17,40,.82);border:1px solid rgba(125,211,252,.5);
+  color:#e8f2ff;border-radius:12px;padding:5px 13px;font-size:.86rem;font-weight:700}
+.sd3d-stat b{color:#e8ff47;font-family:"Space Grotesk","Cairo",sans-serif}
+.sd3d-hint{margin-inline-start:auto;color:#93a7c4;font-size:.85rem;font-weight:600}
+@media (max-width:720px){.sd3d-stage{height:360px}.sd3d-head{max-width:92%}.sd3d-head p{display:none}
+  .sd3d-head h3{font-size:1.05rem}.sd3d-hint{display:none}}
 </style>
 </head>
 <body>
@@ -705,12 +729,12 @@ document.body.classList.add("reduced");}catch(e){}</script>
 <header class="hero wrap">
   <div class="hero-deco" id="heroDeco" aria-hidden="true"></div>
   <h1>مرجعك الحي لكل ما يُبنى ويُعرض <span class="grad">بالذكاء الاصطناعي</span></h1>
-  <p class="lead">مرجع واحد منظم في سبعة أقسام: أنيميشن 3D والتفكيك بمختبر متقدم فيه عشرة أجسام حقيقية تُفكَّك مكوّناتها المسمّاة وتُركَّب قطعةً قطعة، أنيميشن الواجهات بمعرضه الحي، ثم المخططات والتدفقات وخطوط الأنابيب والتصميم ووركفلو الوكلاء والأتمتة، وقسم System Design المتحرك باثنين وخمسين مخططاً حياً لموازنة الحمل والتخزين المؤقت وKubernetes ونظرية CAP وأنماط Joyatres من رحلات منقّطة وEmbeddings ووكلاء وأنماط Cookthecode من Karaoke وواجهات محاكاة وميزان JWT وخطافات أخطاء. الأمثلة مكشوفة ومشغّلة دائماً في حلقات سلسة لا نهائية — كل بطاقة تخبرك متى تُستعمل وبأي أداة ومواصفة حركة، وفيها زرّ ينسخ طلباً جاهزاً ترسله لأي وكيل برمجة.</p>
+  <p class="lead">مرجع واحد منظم في سبعة أقسام: أنيميشن 3D والتفكيك بمختبر متقدم فيه عشرة أجسام حقيقية تُفكَّك مكوّناتها المسمّاة وتُركَّب قطعةً قطعة، أنيميشن الواجهات بمعرضه الحي، ثم المخططات والتدفقات وخطوط الأنابيب والتصميم ووركفلو الوكلاء والأتمتة، وقسم System Design المتحرك بثلاثة وخمسين مخططاً حياً يتصدرها مشهد معمارية ثلاثي الأبعاد تفاعلي لموازنة الحمل والتخزين المؤقت وKubernetes ونظرية CAP وأنماط Joyatres من رحلات منقّطة وEmbeddings ووكلاء وأنماط Cookthecode من Karaoke وواجهات محاكاة وميزان JWT وخطافات أخطاء. الأمثلة مكشوفة ومشغّلة دائماً في حلقات سلسة لا نهائية — كل بطاقة تخبرك متى تُستعمل وبأي أداة ومواصفة حركة، وفيها زرّ ينسخ طلباً جاهزاً ترسله لأي وكيل برمجة.</p>
   <div class="stats">
-    <div class="stat"><b class="en" id="statCount">155</b> مثالاً حياً في حلقة دائمة</div>
+    <div class="stat"><b class="en" id="statCount">156</b> مثالاً حياً في حلقة دائمة</div>
     <div class="stat"><b class="en">7</b> أقسام منظمة</div>
     <div class="stat"><b class="en">10</b> نماذج تفكيك 3D متقدمة</div>
-    <div class="stat"><b class="en">78</b> مخططاً وتدفقاً وتصميماً ووركفلو وSystem Design</div>
+    <div class="stat"><b class="en">79</b> مخططاً وتدفقاً وتصميماً ووركفلو وSystem Design</div>
     <div class="stat">مستوحى من <a href="https://github.com/yuzhang-ai/web-animation-skill" target="_blank" rel="noopener" class="en">web-animation-skill</a></div>
   </div>
   <div class="cta-row">
@@ -849,8 +873,23 @@ document.body.classList.add("reduced");}catch(e){}</script>
 </section>
 
 <section class="wrap ref-sec" id="sysdesign" data-fam="sysdesign">
-  <div class="sec-head"><h2 data-num="07">System Design المتحرك</h2><span class="en">Animated System Design · 52 live diagrams</span></div>
+  <div class="sec-head"><h2 data-num="07">System Design المتحرك</h2><span class="en">Animated System Design · 53 live diagrams</span></div>
   <p class="sec-sub">مفاهيم تصميم الأنظمة كما تُروى في الريلز التعليمية: عقد وخطوط مضيئة على كحلي داكن، حزم تسافر، نص حركي وعدّادات حية. كل مفهوم مخطط يعمل في حلقة لا نهائية بمثال واحد يتنقل — طلب يتوزع على الخوادم، Cache يمتلئ ثم يصيب، عاصفة طلبات تُصدّ بـ429، صفوف تتوزع على Shards، وPod يموت فيُبعث على Node آخر، زائد أنماط مستوحاة من ريلز Joyatres: رحلة نقطة على مسار منقّط، شبكة مخططات مصغّرة، هندسة Embeddings، مصفوفة انتباه مقنّعة، خط مترو طلب LLM، مكعبات MCP وأثر تدقيق جنائي، زائد أنماط مستوحاة من ريلز Cookthecode بأصفر نيون على كحلي مخطّط: تعليق Karaoke بموجة منقّطة، كشف تدريجي لحروف JWT، واجهة دخول وجدول DNS محاكَيان، هاتفا WebSocket، طرفية اختبار حمل حتى 10,000 طلب/ثانية، عدّادا كمون وإنتاجية، ميزان JWT مقابل جلسة، شرائح RAM، موجات فروع Git، قصة تتحول لمفهوم، خطافا DELETE وCORS، Token Chips، رقم عملاق بأيقونات دوّارة وبطاقتا X مقابل Y. انسخ طلب أي بطاقة وسيُبنى في موقعك بنفس الروح.</p>
+  <div class="sd3d" id="sd3d">
+    <div class="sd3d-stage" id="sd3dStage" role="img" aria-label="مشهد ثلاثي الأبعاد لمعمارية قابلة للتوسع: مستخدمون وCDN وموازن حمل وخوادم تطبيق وكاش وقاعدة بيانات ونسخ وقائمة رسائل وعمال، وحزم مضيئة تسافر بينها. اسحب أفقياً لتدوير الكاميرا.">
+      <div class="sd3d-head">
+        <span class="sd3d-badge">المثال الرئيسي · 3D</span>
+        <h3>معمارية قابلة للتوسع في بيئة ثلاثية الأبعاد</h3>
+        <p>عشرة مفاهيم في مشهد واحد: مستخدمون ← CDN ← Load Balancer ← خوادم تطبيق ← Cache وقاعدة بيانات بنسخها، وقائمة رسائل بعمّالها. الحزم المضيئة هي الطلبات وهي تسافر.</p>
+      </div>
+      <div class="sd3d-hud">
+        <span class="sd3d-stat"><b id="sd3dRps">8,420</b> طلب/ثانية</span>
+        <span class="sd3d-stat">p95 <b id="sd3dP95">64ms</b></span>
+        <span class="sd3d-stat">Cache Hit <b id="sd3dHit">92%</b></span>
+        <span class="sd3d-hint">اسحب لتدوير الكاميرا · تدور وحدها ببطء</span>
+      </div>
+    </div>
+  </div>
   <div class="grid ref-grid" id="gridSysdesign"></div>
 </section>
 
@@ -12569,7 +12608,144 @@ if("IntersectionObserver" in window){
   requestAnimationFrame(function(){
     $$(".ref-card").forEach(function(c){ c._init(); }); });
 }
-$("#statCount").textContent=DATA.length+REF.length+10;
+$("#statCount").textContent=DATA.length+REF.length+11; /* +10 exploded +1 featured 3D */
+
+/* ---------- featured 3D system-design scene (Three.js) ----------
+   Original isometric architecture diorama inspired by animated
+   system-design reels: glowing nodes on a platform, travelling
+   packets, slow auto-orbit + drag. Motion switch freezes it to a
+   still frame; no sound of its own (global SFX switch untouched). */
+(function(){
+  var stage=$("#sd3dStage");
+  if(!stage||typeof THREE==="undefined")return;
+  var renderer;
+  try{ renderer=new THREE.WebGLRenderer({antialias:true,alpha:true}); }
+  catch(e){ return; }
+  renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));
+  stage.appendChild(renderer.domElement);
+  var scene=new THREE.Scene();
+  scene.fog=new THREE.Fog(0x0a1128,20,34);
+  var camera=new THREE.PerspectiveCamera(38,1.6,.1,80);
+  scene.add(new THREE.AmbientLight(0x8fb8ff,.85));
+  var key=new THREE.DirectionalLight(0xffffff,1.5);
+  key.position.set(6,12,4); scene.add(key);
+  var rim=new THREE.PointLight(0x22d3ee,60,30);
+  rim.position.set(-8,5,-6); scene.add(rim);
+  var rim2=new THREE.PointLight(0xe8ff47,26,24);
+  rim2.position.set(8,4,7); scene.add(rim2);
+  /* platform */
+  var plat=new THREE.Mesh(new THREE.BoxGeometry(15.6,.5,10.4),
+    new THREE.MeshStandardMaterial({color:0x101f45,roughness:.55,metalness:.35}));
+  plat.position.y=-.25; scene.add(plat);
+  var grid=new THREE.GridHelper(15,30,0x2b4a7a,0x1b3260);
+  grid.position.y=.02; grid.scale.z=.66; scene.add(grid);
+  var edge=new THREE.LineSegments(
+    new THREE.EdgesGeometry(new THREE.BoxGeometry(15.6,.5,10.4)),
+    new THREE.LineBasicMaterial({color:0x38bdf8}));
+  edge.position.y=-.25; scene.add(edge);
+  function label(text,color){
+    var c=document.createElement("canvas"); c.width=320; c.height=84;
+    var g=c.getContext("2d");
+    g.font="800 40px Cairo, sans-serif"; g.textAlign="center";
+    g.shadowColor="rgba(0,0,0,.85)"; g.shadowBlur=10;
+    g.fillStyle=color||"#e8f2ff"; g.fillText(text,160,54);
+    var sp=new THREE.Sprite(new THREE.SpriteMaterial({
+      map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false}));
+    sp.scale.set(2.3,.6,1); return sp; }
+  var nodes={};
+  function node(id,x,z,w,h,d,color,text,shape){
+    var geo=shape==="cyl"?new THREE.CylinderGeometry(w/2,w/2,h,26)
+      :shape==="sph"?new THREE.SphereGeometry(w/2,24,18)
+      :new THREE.BoxGeometry(w,h,d);
+    var m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({
+      color:0x14264f,roughness:.35,metalness:.45,
+      emissive:new THREE.Color(color),emissiveIntensity:.16}));
+    m.position.set(x,h/2,z); scene.add(m);
+    var eg=new THREE.LineSegments(new THREE.EdgesGeometry(geo,24),
+      new THREE.LineBasicMaterial({color:color,transparent:true,opacity:.95}));
+    eg.position.copy(m.position); scene.add(eg);
+    var lb=label(text); lb.position.set(x,h+.62,z); scene.add(lb);
+    nodes[id]={x:x,z:z,h:h,mesh:m,edge:eg,color:color};
+    return nodes[id]; }
+  node("users",-6.2,-1.6,1.15,1.15,1.15,0x60a5fa,"المستخدمون","sph");
+  node("cdn",-4.5,1.9,1.5,1.0,1.5,0x22d3ee,"CDN");
+  node("lb",-2.4,0,1.6,1.7,1.6,0xa78bfa,"Load Balancer");
+  node("app1",.1,-2.5,1.5,1.35,1.5,0x34d399,"App 1");
+  node("app2",.1,0,1.5,1.35,1.5,0x34d399,"App 2");
+  node("app3",.1,2.5,1.5,1.35,1.5,0x34d399,"App 3");
+  node("cache",2.7,-2.4,1.45,1.1,1.45,0xe8ff47,"Cache");
+  node("db",5.3,-2.4,1.7,1.8,1.7,0xf472b6,"قاعدة البيانات","cyl");
+  node("rep1",5.3,-.2,1.3,1.25,1.3,0xf9a8d4,"نسخة ١","cyl");
+  node("rep2",5.3,1.9,1.3,1.25,1.3,0xf9a8d4,"نسخة ٢","cyl");
+  node("queue",2.7,1.7,2.2,.85,1.15,0xfbbf24,"Message Queue");
+  node("workers",2.7,3.7,1.9,1.05,1.3,0xfb923c,"Workers");
+  var routes=[
+    ["users","cdn",0x60a5fa],["cdn","lb",0x22d3ee],["users","lb",0x60a5fa],
+    ["lb","app1",0xa78bfa],["lb","app2",0xa78bfa],["lb","app3",0xa78bfa],
+    ["app1","cache",0xe8ff47],["app2","cache",0xe8ff47],
+    ["cache","db",0xf472b6],["app3","queue",0xfbbf24],
+    ["queue","workers",0xfb923c],["db","rep1",0xf9a8d4],
+    ["db","rep2",0xf9a8d4],["app2","db",0xf472b6]];
+  var packets=[];
+  routes.forEach(function(r,ri){
+    var a=nodes[r[0]],b=nodes[r[1]];
+    var mid=new THREE.Vector3((a.x+b.x)/2,Math.max(a.h,b.h)+1.15,(a.z+b.z)/2);
+    var curve=new THREE.QuadraticBezierCurve3(
+      new THREE.Vector3(a.x,a.h+.15,a.z),mid,
+      new THREE.Vector3(b.x,b.h+.15,b.z));
+    var pts=curve.getPoints(36);
+    var line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),
+      new THREE.LineBasicMaterial({color:r[2],transparent:true,opacity:.4}));
+    scene.add(line);
+    for(var i=0;i<2;i++){
+      var s=new THREE.Mesh(new THREE.SphereGeometry(.13,14,10),
+        new THREE.MeshBasicMaterial({color:r[2]}));
+      var halo=new THREE.Mesh(new THREE.SphereGeometry(.24,14,10),
+        new THREE.MeshBasicMaterial({color:r[2],transparent:true,opacity:.22}));
+      s.add(halo); scene.add(s);
+      packets.push({curve:curve,mesh:s,off:(ri*.37+i*.5)%1,
+        speed:.14+((ri*7)%5)*.018}); } });
+  var az=.72,pol=.92,dragging=false,px=0,py=0,moved=0,camR=17.5;
+  stage.addEventListener("pointerdown",function(e){
+    dragging=true;moved=0;px=e.clientX;py=e.clientY;
+    try{stage.setPointerCapture(e.pointerId);}catch(err){} });
+  stage.addEventListener("pointermove",function(e){
+    if(!dragging)return;
+    var dx=e.clientX-px,dy=e.clientY-py; px=e.clientX;py=e.clientY;
+    moved+=Math.abs(dx)+Math.abs(dy);
+    az-=dx*.006; pol=clamp(pol-dy*.004,.55,1.25); });
+  ["pointerup","pointercancel"].forEach(function(ev){
+    stage.addEventListener(ev,function(){dragging=false;}); });
+  var rpsEl=$("#sd3dRps"),p95El=$("#sd3dP95"),hitEl=$("#sd3dHit"),lastHud=0;
+  function resize(){
+    var w=stage.clientWidth||320,h=stage.clientHeight||330;
+    renderer.setSize(w,h); camera.aspect=w/h; camera.updateProjectionMatrix();
+    camR=w/h<.8?26:(w/h<1.3?21:17.5); }
+  resize(); window.addEventListener("resize",resize);
+  addTicker(stage,function(now){
+    var t=REDUCED?14:now/1000;
+    if(!REDUCED&&!dragging) az+=.0011;
+    var R=camR;
+    camera.position.set(Math.sin(pol)*Math.sin(az)*R,Math.cos(pol)*R,
+      Math.sin(pol)*Math.cos(az)*R);
+    camera.lookAt(0,.7,0);
+    packets.forEach(function(p){
+      var u=(t*p.speed+p.off)%1;
+      p.mesh.position.copy(p.curve.getPoint(u));
+      var sc=.75+.45*Math.sin(u*Math.PI); p.mesh.scale.set(sc,sc,sc); });
+    Object.keys(nodes).forEach(function(id,i){
+      var n=nodes[id];
+      n.mesh.material.emissiveIntensity=.14+.10*Math.sin(t*1.7+i*1.3);
+      n.mesh.position.y=n.h/2+(REDUCED?0:.045*Math.sin(t*1.4+i)); 
+      n.edge.position.y=n.mesh.position.y; });
+    if(now-lastHud>600){ lastHud=now;
+      var load=.5+.5*Math.sin(t*.45);
+      if(rpsEl)rpsEl.textContent=Math.round(5200+load*4800).toLocaleString("en-US");
+      if(p95El)p95El.textContent=Math.round(38+load*load*86)+"ms";
+      if(hitEl)hitEl.textContent=Math.round(88+load*9)+"%"; }
+    renderer.render(scene,camera);
+  });
+})();
 
 /* ---------- global finder: search + family filter across everything ---------- */
 (function(){
@@ -12624,7 +12800,7 @@ $("#statCount").textContent=DATA.length+REF.length+10;
     ["chooser","timing","perf","stacks"].forEach(function(id){
       document.getElementById(id).classList.toggle("sec-hidden",!guidesOk);
     });
-    var total=DATA.length+REF.length+10;
+    var total=DATA.length+REF.length+11;
     countEl.textContent=(activeFam==="all"&&!q)
       ? total+" مثالاً حياً في سبعة أقسام"
       : "يظهر "+shown+" من "+total+" مثالاً";
