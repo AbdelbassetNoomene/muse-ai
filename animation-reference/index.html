@@ -705,12 +705,12 @@ document.body.classList.add("reduced");}catch(e){}</script>
 <header class="hero wrap">
   <div class="hero-deco" id="heroDeco" aria-hidden="true"></div>
   <h1>مرجعك الحي لكل ما يُبنى ويُعرض <span class="grad">بالذكاء الاصطناعي</span></h1>
-  <p class="lead">مرجع واحد منظم في سبعة أقسام: أنيميشن 3D والتفكيك بمختبر متقدم فيه عشرة أجسام حقيقية تُفكَّك مكوّناتها المسمّاة وتُركَّب قطعةً قطعة، أنيميشن الواجهات بمعرضه الحي، ثم المخططات والتدفقات وخطوط الأنابيب والتصميم ووركفلو الوكلاء والأتمتة، وقسم System Design المتحرك بمخططات حية لموازنة الحمل والتخزين المؤقت وKubernetes ونظرية CAP. الأمثلة مكشوفة ومشغّلة دائماً في حلقات سلسة لا نهائية — كل بطاقة تخبرك متى تُستعمل وبأي أداة ومواصفة حركة، وفيها زرّ ينسخ طلباً جاهزاً ترسله لأي وكيل برمجة.</p>
+  <p class="lead">مرجع واحد منظم في سبعة أقسام: أنيميشن 3D والتفكيك بمختبر متقدم فيه عشرة أجسام حقيقية تُفكَّك مكوّناتها المسمّاة وتُركَّب قطعةً قطعة، أنيميشن الواجهات بمعرضه الحي، ثم المخططات والتدفقات وخطوط الأنابيب والتصميم ووركفلو الوكلاء والأتمتة، وقسم System Design المتحرك بسبعة وثلاثين مخططاً حياً لموازنة الحمل والتخزين المؤقت وKubernetes ونظرية CAP وأنماط Joyatres من رحلات منقّطة وEmbeddings ووكلاء. الأمثلة مكشوفة ومشغّلة دائماً في حلقات سلسة لا نهائية — كل بطاقة تخبرك متى تُستعمل وبأي أداة ومواصفة حركة، وفيها زرّ ينسخ طلباً جاهزاً ترسله لأي وكيل برمجة.</p>
   <div class="stats">
     <div class="stat"><b class="en" id="statCount">126</b> مثالاً حياً في حلقة دائمة</div>
     <div class="stat"><b class="en">7</b> أقسام منظمة</div>
     <div class="stat"><b class="en">10</b> نماذج تفكيك 3D متقدمة</div>
-    <div class="stat"><b class="en">49</b> مخططاً وتدفقاً وتصميماً ووركفلو وSystem Design</div>
+    <div class="stat"><b class="en">63</b> مخططاً وتدفقاً وتصميماً ووركفلو وSystem Design</div>
     <div class="stat">مستوحى من <a href="https://github.com/yuzhang-ai/web-animation-skill" target="_blank" rel="noopener" class="en">web-animation-skill</a></div>
   </div>
   <div class="cta-row">
@@ -849,8 +849,8 @@ document.body.classList.add("reduced");}catch(e){}</script>
 </section>
 
 <section class="wrap ref-sec" id="sysdesign" data-fam="sysdesign">
-  <div class="sec-head"><h2 data-num="07">System Design المتحرك</h2><span class="en">Animated System Design · 23 live diagrams</span></div>
-  <p class="sec-sub">مفاهيم تصميم الأنظمة كما تُروى في الريلز التعليمية: عقد وخطوط مضيئة على كحلي داكن، حزم تسافر، نص حركي وعدّادات حية. كل مفهوم مخطط يعمل في حلقة لا نهائية بمثال واحد يتنقل — طلب يتوزع على الخوادم، Cache يمتلئ ثم يصيب، عاصفة طلبات تُصدّ بـ429، صفوف تتوزع على Shards، وPod يموت فيُبعث على Node آخر. انسخ طلب أي بطاقة وسيُبنى في موقعك بنفس الروح.</p>
+  <div class="sec-head"><h2 data-num="07">System Design المتحرك</h2><span class="en">Animated System Design · 37 live diagrams</span></div>
+  <p class="sec-sub">مفاهيم تصميم الأنظمة كما تُروى في الريلز التعليمية: عقد وخطوط مضيئة على كحلي داكن، حزم تسافر، نص حركي وعدّادات حية. كل مفهوم مخطط يعمل في حلقة لا نهائية بمثال واحد يتنقل — طلب يتوزع على الخوادم، Cache يمتلئ ثم يصيب، عاصفة طلبات تُصدّ بـ429، صفوف تتوزع على Shards، وPod يموت فيُبعث على Node آخر، زائد أنماط مستوحاة من ريلز Joyatres: رحلة نقطة على مسار منقّط، شبكة مخططات مصغّرة، هندسة Embeddings، مصفوفة انتباه مقنّعة، خط مترو طلب LLM، مكعبات MCP وأثر تدقيق جنائي. انسخ طلب أي بطاقة وسيُبنى في موقعك بنفس الروح.</p>
   <div class="grid ref-grid" id="gridSysdesign"></div>
 </section>
 
@@ -11494,6 +11494,451 @@ RD.sdHanoi=function(el){ var o=RC(el),x=o.x;
     sdFoot(o,"حركة "+(idx+1)+" من 15 · أربعة أقراص = 2⁴−1 حركة مثلى",SD.violet);
   }); };
 
+/* ---------- Joyatres-inspired patterns ----------
+   Inspired by patterns seen in Joyatres Technology reels (dotted journeys,
+   mini-diagram grids, combinatorial growth, embedding geometry, masked
+   attention, layer metaphors, metro lines, split screens, iso cubes,
+   forensic audit trails, token zoom, winding roadmaps). Original canvas
+   diagrams; no video, image or text taken from the page. */
+function sdRand(seed){ var s=seed; return function(){
+  s=(s*1103515245+12345)%2147483648; return s/2147483648; }; }
+function sdIso(x,cx,cy,s,color,alpha){ x.save(); x.globalAlpha=alpha==null?1:alpha;
+  var w=s,h=s*.58;
+  function face(pts,fill){ x.beginPath(); x.moveTo(pts[0][0],pts[0][1]);
+    for(var i=1;i<pts.length;i++)x.lineTo(pts[i][0],pts[i][1]);
+    x.closePath(); x.fillStyle=fill; x.fill();
+    x.strokeStyle="rgba(232,242,255,.55)"; x.lineWidth=1.2; x.stroke(); }
+  face([[cx,cy-h],[cx+w,cy-h/2],[cx,cy],[cx-w,cy-h/2]],color);
+  face([[cx-w,cy-h/2],[cx,cy],[cx,cy+h],[cx-w,cy+h/2]],color+"99");
+  face([[cx,cy],[cx+w,cy-h/2],[cx+w,cy+h/2],[cx,cy+h]],color+"cc");
+  x.restore(); }
+
+RD.sdJourney=function(el){ var o=RC(el),x=o.x;
+  var stops=[["المستخدم","User"],["Ingress",""],["Service",""],["Pod",""],["قاعدة البيانات","DB"]];
+  var cols=[SD.blue,SD.violet,SD.cyan,SD.green,SD.amber];
+  return addTicker(el,function(now){ var p=ph(now,9,0.2); sdStage(o);
+    sdTitle(o,"رحلة طلب Kubernetes على مسار منقّط");
+    var pts=stops.map(function(s,i){ return [o.w*(.10+.20*i),
+      118+Math.sin(i*1.9)*34]; });
+    x.save(); x.setLineDash([2,7]); x.lineCap="round";
+    x.strokeStyle="rgba(125,211,252,.55)"; x.lineWidth=3;
+    x.beginPath(); x.moveTo(pts[0][0],pts[0][1]);
+    for(var i=1;i<pts.length;i++){ var mx=(pts[i-1][0]+pts[i][0])/2;
+      x.bezierCurveTo(mx,pts[i-1][1],mx,pts[i][1],pts[i][0],pts[i][1]); }
+    x.stroke(); x.restore();
+    var trav=EASE.inOut(seg(p,.04,.88));
+    var total=pts.length-1, fi=trav*total, cur=Math.min(total-1,Math.floor(fi));
+    for(var t2=0;t2<14;t2++){ var tp=clamp(trav-t2*.012,0,1);
+      var pp=polyPt(pts,tp);
+      x.save(); x.globalAlpha=.5-t2*.035; x.fillStyle=SD.cyan;
+      x.beginPath(); x.arc(pp[0],pp[1],5-t2*.28,0,7); x.fill(); x.restore(); }
+    var head=polyPt(pts,trav);
+    x.save(); x.shadowColor=SD.cyan; x.shadowBlur=18; x.fillStyle="#fff";
+    x.beginPath(); x.arc(head[0],head[1],6.5,0,7); x.fill(); x.restore();
+    stops.forEach(function(s,i){ var done=trav*total>=i-.02;
+      sdDot(o,pts[i][0],pts[i][1],15,cols[i],done?"✓":"",done?1:0);
+      txt(x,s[0],pts[i][0],pts[i][1]+30,done?SD.ink:SD.mut,10.5,700);
+      if(s[1]) txt(x,s[1],pts[i][0],pts[i][1]+43,SD.mut,9,600); });
+    var cap=p>.9?"وصل الطلب — الرد يعود على نفس المسار":
+      "المحطة "+(cur+1)+" من 5: "+stops[cur][0]+" ← "+stops[cur+1][0];
+    sdFoot(o,cap,p>.9?SD.green:SD.cyan);
+  }); };
+
+RD.sdMiniGrid=function(el){ var o=RC(el),x=o.x;
+  var cells=[["Load Balancer",SD.cyan],["Cache",SD.green],["Queue",SD.amber],
+             ["Sharding",SD.violet],["Gateway",SD.pink],["CDN",SD.blue]];
+  return addTicker(el,function(now){ var p=ph(now,12,0.4); sdStage(o);
+    sdTitle(o,"شبكة مخططات مصغّرة والكاميرا تنتقل بينها");
+    var gx=26,gy=38,gw=o.w-52,gh=o.h-78,cw=gw/3,ch=gh/2;
+    var focus=Math.floor(p*6)%6, fr=p*6-Math.floor(p*6);
+    cells.forEach(function(c,i){ var cx=gx+(i%3)*cw, cy=gy+Math.floor(i/3)*ch;
+      var on=i===focus, zoom=on?1+.10*EASE.outCubic(seg(fr,0,.35)):1;
+      x.save(); x.translate(cx+cw/2,cy+ch/2); x.scale(zoom,zoom);
+      x.translate(-cw/2,-ch/2);
+      rr(x,3,3,cw-6,ch-6,10);
+      x.fillStyle=on?"rgba(13,24,54,.95)":"rgba(13,24,54,.55)"; x.fill();
+      x.strokeStyle=on?c[1]:SD.line; x.lineWidth=on?2.4:1.2; x.stroke();
+      var ny=ch*.52, nx=[cw*.2,cw*.5,cw*.8];
+      sdWire(x,nx[0]+8,ny,nx[1]-11,ny,c[1],on?.9:.35);
+      sdWire(x,nx[1]+11,ny,nx[2]-8,ny,c[1],on?.9:.35);
+      sdDot(o,nx[0],ny,8,SD.blue,"",on?1:0);
+      sdNode(o,nx[1],ny,22,22,"","",c[1],on?1:0);
+      sdDot(o,nx[2],ny,8,SD.green,"",on?1:0);
+      var pp=ph(now,on?1.6:3.4,i*.37);
+      if(pp<.5) packet(x,[[nx[0]+8,ny],[nx[1]-11,ny]],pp*2,c[1],3.6,on?1:.4);
+      else packet(x,[[nx[1]+11,ny],[nx[2]-8,ny]],(pp-.5)*2,c[1],3.6,on?1:.4);
+      txt(x,c[0],cw/2,15,on?SD.ink:SD.mut,9.5,700);
+      x.restore(); });
+    sdFoot(o,"كل خلية مخطط حي كامل — الكاميرا تزورها واحدة واحدة",SD.cyan);
+  }); };
+
+RD.sdMesh=function(el){ var o=RC(el),x=o.x;
+  return addTicker(el,function(now){ var p=ph(now,11,0.1); sdStage(o);
+    sdTitle(o,"نمو الروابط: من 3 عقد إلى 11 تنفجر الشبكة");
+    var nF=3+8*EASE.inOut(seg(p,.05,.72));
+    if(p>.9) nF=3+8*(1-seg(p,.9,1));
+    var n=Math.max(3,Math.round(nF)), cx=o.w/2, cy=o.h/2+8;
+    var R=Math.min(o.w*.36,74), pts=[];
+    for(var i=0;i<n;i++){ var a=-Math.PI/2+i/n*Math.PI*2;
+      pts.push([cx+Math.cos(a)*R,cy+Math.sin(a)*R*.82]); }
+    var edges=n*(n-1)/2, drawn=0;
+    for(var i2=0;i2<n;i2++) for(var j=i2+1;j<n;j++){
+      var hot=(i2===n-1||j===n-1);
+      ln(x,pts[i2][0],pts[i2][1],pts[j][0],pts[j][1],
+         hot?"rgba(244,114,182,.75)":"rgba(125,211,252,.30)",hot?1.8:1.1);
+      drawn++; }
+    pts.forEach(function(pt,i3){
+      sdDot(o,pt[0],pt[1],i3===n-1?13:11,
+        i3===n-1?SD.pink:SD.cyan,String(i3+1),i3===n-1?1:0); });
+    sdChip(o,cx,cy,n+" عقدة · "+edges+" رابطاً",edges>30?SD.pink:SD.cyan);
+    sdFoot(o,"الروابط = n(n−1)/2 — عقدة واحدة جديدة تضيف "+(n-1)+" روابط",
+      edges>30?SD.amber:SD.mut);
+  }); };
+
+RD.sdEmbed=function(el){ var o=RC(el),x=o.x;
+  var rnd=sdRand(42), clusters=[
+    {cx:.20,cy:.36,c:SD.cyan},{cx:.38,cy:.68,c:SD.violet},
+    {cx:.58,cy:.34,c:SD.green},{cx:.74,cy:.66,c:SD.amber}];
+  var pts=[];
+  clusters.forEach(function(cl,ci){ for(var i=0;i<16;i++){
+    var a=rnd()*6.28, r=Math.pow(rnd(),.6);
+    pts.push({x:cl.cx+Math.cos(a)*r*.085,y:cl.cy+Math.sin(a)*r*.16,c:cl.c,ci:ci}); } });
+  return addTicker(el,function(now){ var p=ph(now,10,0.3); sdStage(o);
+    sdTitle(o,"هندسة Embeddings: عناقيد وبيضاويات بحث");
+    var qx=o.w*.47, qy=o.h*.5;
+    clusters.forEach(function(cl,i){ var on=i===1||i===2;
+      x.save(); x.beginPath();
+      x.ellipse(o.w*cl.cx,o.h*cl.cy+6,o.w*.105,o.h*.21,-.4,0,7);
+      x.fillStyle=cl.c+(on?"1f":"0d"); x.fill();
+      x.strokeStyle=cl.c; x.globalAlpha=on?.85:.35; x.lineWidth=1.6;
+      x.setLineDash([5,5]); x.stroke(); x.restore(); });
+    var ring=EASE.outCubic(seg(p,.12,.55));
+    if(ring>0&&ring<1){ x.save(); x.beginPath();
+      x.arc(qx,qy,ring*o.w*.30,0,7);
+      x.strokeStyle=SD.pink; x.globalAlpha=.8*(1-ring); x.lineWidth=2.4;
+      x.stroke(); x.restore(); }
+    var sorted=pts.map(function(pt){ return {pt:pt,
+      d:Math.hypot(o.w*pt.x-qx,o.h*pt.y-qy)}; })
+      .sort(function(a,b){return a.d-b.d;});
+    var k=5, reveal=Math.floor(seg(p,.3,.75)*k);
+    sorted.slice(0,k).forEach(function(s,i){ if(i<reveal)
+      ln(x,qx,qy,o.w*s.pt.x,o.h*s.pt.y,"rgba(244,114,182,.8)",1.6); });
+    pts.forEach(function(pt){ x.fillStyle=pt.c;
+      x.beginPath(); x.arc(o.w*pt.x,o.h*pt.y,3,0,7); x.fill(); });
+    sorted.slice(0,reveal).forEach(function(s){
+      x.save(); x.shadowColor=SD.pink; x.shadowBlur=10; x.fillStyle="#fff";
+      x.beginPath(); x.arc(o.w*s.pt.x,o.h*s.pt.y,4.4,0,7); x.fill(); x.restore(); });
+    sdDot(o,qx,qy,11,SD.pink,"؟",1);
+    txt(x,"IVF: ابحث في أقرب بيضاويتين",o.w*.24,42,SD.cyan,10,700);
+    txt(x,"HNSW: اقفز بين الجيران",o.w*.78,42,SD.amber,10,700);
+    sdFoot(o,reveal>=k?"أقرب 5 متجهات وُجدت دون مسح الكل":
+      "سؤالك نقطة في الفضاء — الأقرب إليها هو الأقرب معنىً",SD.pink);
+  }); };
+
+RD.sdAttn=function(el){ var o=RC(el),x=o.x;
+  var toks=["القط","يجلس","على","الحصير","وينظر","إلى","النافذة","بهدوء"];
+  return addTicker(el,function(now){ var p=ph(now,10,0.5); sdStage(o);
+    sdTitle(o,"مصفوفة انتباه مقنّعة وذاكرة KV تنكمش");
+    var n=8, gx=30, gy=44, cell=Math.min(17,(o.w*.52)/n);
+    var wave=seg(p,.05,.7)*n;
+    for(var r=0;r<n;r++) for(var c=0;c<n;c++){
+      var px=gx+c*cell, py=gy+r*cell;
+      if(c>r){ rr(x,px+1,py+1,cell-2,cell-2,3);
+        x.fillStyle="rgba(147,167,196,.10)"; x.fill();
+        ln(x,px+4,py+4,px+cell-4,py+cell-4,"rgba(147,167,196,.35)",1.2); }
+      else { var lit=clamp(wave-r,0,1);
+        var inten=.25+.75*Math.abs(Math.sin(r*1.7+c*2.3));
+        rr(x,px+1,py+1,cell-2,cell-2,3);
+        x.fillStyle="rgba(34,211,238,"+(0.08+0.8*lit*inten)+")"; x.fill();
+        if(c===r){ x.strokeStyle=SD.amber; x.lineWidth=1.6; x.stroke(); } } }
+    txt(x,"كل توكن يرى الماضي فقط — المستقبل مقنّع",gx+n*cell/2,gy+n*cell+16,SD.mut,10,600);
+    var bx=o.w*.62, bw=o.w*.32;
+    txt(x,"KV Cache",bx+bw/2,52,SD.ink,11,800);
+    var shrink=EASE.inOut(seg(p,.15,.8));
+    [["MHA كامل",1,SD.red],["GQA مجموعات",.5,SD.amber],
+     ["MLA مضغوط",.14,SD.green]].forEach(function(row,i){
+      var y=76+i*34, frac=lerp(1,row[1],shrink);
+      txt(x,row[0],bx+bw/2,y-11,SD.mut,9.5,700);
+      sdBar(x,bx,y,bw,9,frac,row[2]);
+      txt(x,Math.round(frac*100)+"%",bx+bw+2,y+4,row[2],10,800,"left"); });
+    sdFoot(o,"قناع سلّمي يحفظ السببية، وضغط KV يوفّر ذاكرة GPU",SD.cyan);
+  }); };
+
+RD.sdLVM=function(el){ var o=RC(el),x=o.x;
+  return addTicker(el,function(now){ var p=ph(now,9,0.2); sdStage(o);
+    sdTitle(o,"طبقات LVM: أقراص تتجمع ثم تُقسَّم بحرية");
+    var bw=34,bh=20;
+    function block(cx,cy,color,label,alpha){ x.save();
+      x.globalAlpha=alpha==null?1:alpha;
+      rr(x,cx-bw/2,cy-bh/2,bw,bh,5);
+      x.fillStyle="rgba(13,24,54,.9)"; x.fill();
+      x.strokeStyle=color; x.lineWidth=1.7; x.stroke();
+      txt(x,label,cx,cy,SD.ink,9,700); x.restore(); }
+    var pvX=[o.w*.18,o.w*.34,o.w*.50], pvY=o.h-52;
+    pvX.forEach(function(px,i){ block(px,pvY,SD.blue,"PV"+(i+1));
+      txt(x,"قرص "+[500,500,1000][i]+"G",px,pvY+20,SD.mut,9,600); });
+    var lift=EASE.inOut(seg(p,.08,.42));
+    pvX.forEach(function(px,i){ var t=clamp(lift*1.4-i*.18,0,1);
+      if(t>0&&t<1) block(lerp(px,o.w*.34,t),lerp(pvY,118,t),SD.cyan,"",.9); });
+    var vgOn=p>.4;
+    rr(x,o.w*.10,96,o.w*.48,44,12);
+    x.fillStyle=vgOn?"rgba(34,211,238,.14)":"rgba(13,24,54,.6)"; x.fill();
+    x.strokeStyle=vgOn?SD.cyan:SD.line; x.lineWidth=2; x.stroke();
+    txt(x,"VG — بركة تخزين واحدة 2TB",o.w*.34,112,vgOn?SD.ink:SD.mut,11,800);
+    sdBar(x,o.w*.16,126,o.w*.36,7,vgOn?EASE.outCubic(seg(p,.42,.6)):0,SD.cyan);
+    var lvs=[["LV /root",.30,SD.green],["LV /data",.62,SD.amber],
+             ["LV /backup",.86,SD.violet]];
+    lvs.forEach(function(lv,i){ var t=EASE.outBack(seg(p,.55+i*.12,.78+i*.12));
+      if(t<=0)return; var cx=o.w*.72, cy=52+i*46;
+      sdWire(x,o.w*.58,118,cx-52,cy,lv[2],.8);
+      x.save(); x.translate(cx,cy); x.scale(Math.max(.01,t),Math.max(.01,t));
+      sdNode(o,0,0,104,34,lv[0],"",lv[2],1); x.restore(); });
+    sdFoot(o,p>.85?"كبِّر أي LV دون إعادة تقسيم الأقراص":
+      "PV أقراص ← VG بركة ← LV أحجام منطقية",SD.cyan);
+  }); };
+
+RD.sdGPU=function(el){ var o=RC(el),x=o.x;
+  return addTicker(el,function(now){ var p=ph(now,8,0.6); sdStage(o);
+    sdTitle(o,"مقطع GPU: أنوية وذاكرة HBM حولها");
+    var chipX=o.w*.24, chipY=48, chipW=o.w*.52, chipH=o.h-96;
+    rr(x,chipX,chipY,chipW,chipH,14);
+    x.fillStyle="rgba(13,24,54,.85)"; x.fill();
+    x.strokeStyle=SD.violet; x.lineWidth=2.2; x.stroke();
+    txt(x,"GPU Die",o.w/2,chipY+14,SD.violet,10.5,800);
+    var cols=8,rows=4,cw=(chipW-28)/cols,chh=(chipH-52)/rows;
+    for(var r=0;r<rows;r++) for(var c=0;c<cols;c++){
+      var wave=(Math.sin(now/420-(c+r)*.75)+1)/2;
+      var px=chipX+14+c*cw, py=chipY+28+r*chh;
+      rr(x,px+2,py+2,cw-4,chh-4,4);
+      x.fillStyle="rgba(34,211,238,"+(0.10+0.75*wave)+")"; x.fill(); }
+    txt(x,"SM Cores ×128",o.w/2,chipY+chipH-12,SD.mut,9.5,700);
+    [-1,1].forEach(function(side){ var sx=o.w/2+side*(chipW/2+34);
+      for(var i=0;i<4;i++){ var y=chipY+12+i*((chipH-16)/4);
+        rr(x,sx-22,y,44,(chipH-16)/4-5,5);
+        x.fillStyle="rgba(251,191,36,.16)"; x.fill();
+        x.strokeStyle=SD.amber; x.lineWidth=1.5; x.stroke(); }
+      txt(x,"HBM",sx,chipY-12,SD.amber,10,800);
+      var pp=ph(now,1.8,side>0?.9:0);
+      packet(x,[[sx-side*22,o.h/2+6],[o.w/2+side*chipW/2,o.h/2+6]],
+        pp<.5?pp*2:(1-pp)*2,SD.amber,4.5); });
+    sdBar(x,chipX+14,chipY+chipH+10,chipW-28,7,
+      .55+.35*Math.sin(now/700),SD.green);
+    txt(x,"L2 Cache",o.w/2,chipY+chipH+28,SD.mut,9.5,700);
+    sdFoot(o,"آلاف الأنوية الصغيرة + ذاكرة ملاصقة = توازٍ هائل",SD.violet);
+  }); };
+
+RD.sdOrchChoreo=function(el){ var o=RC(el),x=o.x;
+  var svc=["طلب","دفع","مخزون","شحن"];
+  var cols=[SD.cyan,SD.green,SD.amber,SD.violet];
+  return addTicker(el,function(now){ var p=ph(now,10,0.15); sdStage(o);
+    sdTitle(o,"Orchestration مقابل Choreography");
+    ln(x,o.w/2,36,o.w/2,o.h-34,SD.line,1.6);
+    txt(x,"قائد مركزي يأمر",o.w*.25,46,SD.cyan,10.5,800);
+    txt(x,"أحداث بلا قائد",o.w*.75,46,SD.pink,10.5,800);
+    var hubX=o.w*.25, hubY=118, step=Math.floor(p*4)%4, fr=p*4-Math.floor(p*4);
+    var pos=svc.map(function(s,i){ var a=Math.PI*(.15+.7*i/3);
+      return [hubX+Math.cos(a)*o.w*.17,hubY+Math.sin(a)*52]; });
+    pos.forEach(function(pt,i){ sdWire(x,hubX,hubY,pt[0],pt[1],
+      i===step?cols[i]:SD.line,i===step?.95:.35); });
+    pos.forEach(function(pt,i){ sdNode(o,pt[0],pt[1],52,26,svc[i],"",
+      cols[i],i===step&&fr>.4?1:0); });
+    sdNode(o,hubX,hubY,86,34,"Orchestrator","",SD.cyan,1);
+    packet(x,[[hubX,hubY],pos[step]],EASE.inOut(seg(fr,0,.7)),cols[step],5);
+    var busY=118, bx0=o.w*.58, bx1=o.w*.94;
+    rr(x,bx0,busY-13,bx1-bx0,26,13);
+    x.fillStyle="rgba(244,114,182,.15)"; x.fill();
+    x.strokeStyle=SD.pink; x.lineWidth=2; x.stroke();
+    txt(x,"Event Bus",o.w*.76,busY,SD.pink,10.5,800);
+    svc.forEach(function(s,i){ var sx=bx0+(i+.5)*(bx1-bx0)/4;
+      var above=i%2===0, sy=above?66:170;
+      sdWire(x,sx,busY+(above?-13:13),sx,sy+(above?13:-13),cols[i],.55);
+      sdNode(o,sx,sy,52,26,s,"",cols[i],i===step?1:0);
+      var pp=ph(now,2.6,i*.65);
+      packet(x,[[sx,sy+(above?13:-13)],[sx,busY+(above?-13:13)]],
+        pp<.5?pp*2:(1-pp)*2,cols[i],4); });
+    sdFoot(o,"أوامر متسلسلة من محور — أم ردود فعل مستقلة على أحداث؟",SD.mut);
+  }); };
+
+RD.sdMetro=function(el){ var o=RC(el),x=o.x;
+  var stops=[["Enter","يصل الطلب"],["Tokenize","نص ← توكنات"],
+    ["Prefill","قراءة السياق دفعة واحدة"],["Decode","توكن كل خطوة"],
+    ["Stream","بثّ الرد حرفاً حرفاً"],["Done","انتهى الرد"]];
+  var cols=[SD.blue,SD.violet,SD.cyan,SD.amber,SD.green,SD.pink];
+  return addTicker(el,function(now){ var p=ph(now,11,0.25); sdStage(o);
+    sdTitle(o,"خط مترو حياة طلب LLM من Enter إلى الرد");
+    var lx=o.w*.70, y0=48, y1=o.h-46;
+    ln(x,lx,y0,lx,y1,SD.line,5);
+    var trav=EASE.inOut(seg(p,.03,.92))*(stops.length-1);
+    ln(x,lx,y0,lx,y0+(y1-y0)*trav/(stops.length-1),SD.cyan,5);
+    stops.forEach(function(s,i){ var y=y0+(y1-y0)*i/(stops.length-1);
+      var done=trav>=i-.02, here=Math.abs(trav-i)<.45;
+      sdDot(o,lx,y,here?13:10,cols[i],done?"✓":"",here?1:(done?1:0));
+      txt(x,s[0],lx-24,y-6,done?SD.ink:SD.mut,11,800,"right");
+      txt(x,s[1],lx-24,y+8,SD.mut,9.5,600,"right"); });
+    var ty=y0+(y1-y0)*trav/(stops.length-1);
+    x.save(); x.shadowColor=SD.cyan; x.shadowBlur=16; x.fillStyle="#fff";
+    x.beginPath(); x.arc(lx,ty,6,0,7); x.fill(); x.restore();
+    if(trav>2.6&&trav<4.6){ var nTok=Math.floor((trav-2.6)*14);
+      for(var i=0;i<Math.min(nTok,10);i++)
+        sdChip(o,lx+52,64+i*15,"tok"+(i+1),SD.amber); }
+    sdFoot(o,"محطات ثابتة لكل طلب — أبطأها Decode لأنه متسلسل",SD.cyan);
+  }); };
+
+RD.sdSplitAgent=function(el){ var o=RC(el),x=o.x;
+  return addTicker(el,function(now){ var p=ph(now,11,0.35); sdStage(o);
+    sdTitle(o,"نفس الحادث: LLM يردّ وAgent يتصرف");
+    ln(x,o.w/2,36,o.w/2,o.h-34,SD.line,1.6);
+    txt(x,"LLM — نص فقط",o.w*.25,46,SD.amber,10.5,800);
+    txt(x,"Agent — أدوات وفعل",o.w*.75,46,SD.green,10.5,800);
+    rr(x,26,58,o.w*.42,30,10); x.fillStyle="rgba(251,113,133,.14)"; x.fill();
+    x.strokeStyle=SD.red; x.lineWidth=1.6; x.stroke();
+    txt(x,"تنبيه: الخادم لا يردّ!",26+o.w*.21,73,SD.red,10.5,800);
+    rr(x,o.w*.54,58,o.w*.42,30,10); x.fillStyle="rgba(251,113,133,.14)"; x.fill();
+    x.strokeStyle=SD.red; x.lineWidth=1.6; x.stroke();
+    txt(x,"تنبيه: الخادم لا يردّ!",o.w*.54+o.w*.21,73,SD.red,10.5,800);
+    var lines=["جرّب إعادة التشغيل…","تحقق من السجلات…","ربما الذاكرة ممتلئة…"];
+    lines.forEach(function(s,i){ var t=seg(p,.12+i*.2,.3+i*.2);
+      if(t<=0)return; var y=112+i*28;
+      rr(x,34,y-12,o.w*.38,24,12);
+      x.fillStyle="rgba(251,191,36,.12)"; x.fill();
+      x.strokeStyle="rgba(251,191,36,.5)"; x.lineWidth=1.2; x.stroke();
+      txt(x,s.slice(0,Math.ceil(s.length*t)),34+o.w*.19,y,SD.amber,10,700); });
+    var acts=[["شخّص: قرص ممتلئ",.15],["نظّف السجلات القديمة",.38],
+              ["أعد تشغيل الخدمة",.61],["تحقق: 200 OK",.84]];
+    acts.forEach(function(a,i){ var t=seg(p,a[1],a[1]+.16), y=112+i*28;
+      var done=t>=1;
+      sdDot(o,o.w*.58,y,10,done?SD.green:SD.cyan,done?"✓":String(i+1),
+        t>0?1:0);
+      txt(x,a[0],o.w*.58+18,y,t>0?SD.ink:SD.mut,10.5,700,"left"); });
+    var rec=EASE.inOut(seg(p,.84,.97));
+    sdBar(x,o.w*.56,o.h-44,o.w*.40,8,rec,SD.green);
+    sdFoot(o,p>.95?"الحادث انتهى عند Agent — وما زال نصاً عند LLM":
+      "واحد يصف الحل، والآخر ينفّذه ويتحقق",p>.95?SD.green:SD.mut);
+  }); };
+
+RD.sdMCP=function(el){ var o=RC(el),x=o.x;
+  var tools=[["Files",SD.cyan],["DB",SD.green],["Web",SD.blue],
+    ["Git",SD.amber],["Mail",SD.pink],["Maps",SD.violet],
+    ["Shell",SD.red],["Docs",SD.cyan],["API",SD.green]];
+  return addTicker(el,function(now){ var p=ph(now,11,0.45); sdStage(o);
+    sdTitle(o,"مكعبات MCP تتكدس: أداة جديدة لكل مكعب");
+    var baseY=o.h-58, s=Math.min(30,o.w*.085);
+    var placed=Math.floor(seg(p,.04,.85)*tools.length);
+    var spots=[];
+    for(var r2=0;r2<3;r2++) for(var c2=0;c2<3;c2++)
+      spots.push([o.w/2+(c2-r2)*s*1.06,baseY-(c2+r2)*s*.30]);
+    var order=[4,1,7,3,5,0,8,2,6];
+    tools.forEach(function(t,i){ var sp=spots[order[i]];
+      var drop=EASE.outCubic(seg(p,.04+i*.09,.16+i*.09));
+      if(drop<=0)return;
+      var y=lerp(40,sp[1],drop);
+      sdIso(x,sp[0],y,s,t[1],drop<1?.85:1);
+      if(drop>=1) txt(x,t[0],sp[0],sp[1]-s*.30,"#0a1128",8.5,800); });
+    sdNode(o,o.w*.16,86,86,36,"Host","LLM App",SD.violet,1);
+    if(placed>0) sdWire(x,o.w*.16+43,86,o.w/2-s*1.4,baseY-s,SD.violet,.7);
+    sdChip(o,o.w*.84,86,placed+" / 9 أدوات",SD.cyan);
+    sdFoot(o,"بروتوكول واحد يصل النموذج بأي أداة — بلا تكامل خاص",SD.violet);
+  }); };
+
+RD.sdAudit=function(el){ var o=RC(el),x=o.x;
+  var agents=[["وكيل أ",SD.cyan],["وكيل ب",SD.amber],["وكيل ج",SD.pink]];
+  return addTicker(el,function(now){ var p=ph(now,11,0.55); sdStage(o);
+    sdTitle(o,"أثر تدقيق جنائي: ثلاثة وكلاء وسجل واحد");
+    var logX=o.w*.76, logY=112;
+    agents.forEach(function(a,i){ var ax=o.w*.14, ay=62+i*50;
+      var suspect=i===1, reveal=p>.55;
+      var path=[[ax+34,ay],[o.w*.46,ay],[logX-58,logY]];
+      x.save(); x.setLineDash([3,6]); x.lineCap="round";
+      x.strokeStyle=suspect&&reveal?"rgba(251,113,133,.95)":
+        "rgba(125,211,252,.4)"; x.lineWidth=suspect&&reveal?3:2;
+      x.beginPath(); x.moveTo(path[0][0],path[0][1]);
+      x.lineTo(path[1][0],path[1][1]); x.lineTo(path[2][0],path[2][1]);
+      x.stroke(); x.restore();
+      sdNode(o,ax,ay,68,34,a[0],"",suspect&&reveal?SD.red:a[1],
+        suspect&&reveal?3:1);
+      var pp=ph(now,3.2,i*1.05);
+      packet(x,path,pp,suspect&&reveal?SD.red:a[1],4.5); });
+    rr(x,logX-56,52,112,120,12);
+    x.fillStyle="rgba(13,24,54,.92)"; x.fill();
+    x.strokeStyle=p>.55?SD.red:SD.cyan; x.lineWidth=2.2; x.stroke();
+    txt(x,"CloudTrail",logX,68,SD.ink,11,800);
+    var rows=[["09:41 قراءة",SD.mut],["09:43 كتابة",SD.mut],
+              ["09:44 حذف!",SD.red],["09:44 من: وكيل ب",SD.red]];
+    rows.forEach(function(r,i){ var t=seg(p,.15+i*.13,.3+i*.13);
+      if(t<=0)return;
+      txt(x,r[0],logX,92+i*20,r[1],10,i>=2?800:600); });
+    if(p>.78) sdChip(o,o.w*.32,o.h-46,"المشتبه: وكيل ب — بالدليل",SD.red);
+    sdFoot(o,"كل فعل مسجل بوقته وفاعله — لا إنكار بعد الحادث",
+      p>.55?SD.red:SD.cyan);
+  }); };
+
+RD.sdTokenZoom=function(el){ var o=RC(el),x=o.x;
+  return addTicker(el,function(now){ var p=ph(now,12,0.65); sdStage(o);
+    sdTitle(o,"تكبير داخل التوكن في مخطط تسلسل SSO");
+    var lanes=[["المستخدم",o.w*.16,SD.blue],["App",o.w*.46,SD.cyan],
+               ["IdP",o.w*.78,SD.violet]];
+    lanes.forEach(function(l){ ln(x,l[1],52,l[1],o.h-44,SD.line,1.8);
+      sdNode(o,l[1],44,76,26,l[0],"",l[2],1); });
+    var msgs=[[0,1,"افتح التطبيق",66,SD.blue],[1,2,"حوّل لتسجيل الدخول",92,SD.cyan],
+              [2,0,"كلمة السر + MFA",118,SD.violet],[2,1,"code",142,SD.amber],
+              [1,2,"بدّل code بتوكن",164,SD.cyan]];
+    msgs.forEach(function(m,i){ var t=seg(p,.04+i*.09,.13+i*.09);
+      if(t<=0)return; var x1=lanes[m[0]][1], x2=lanes[m[1]][1];
+      arrowTo(x,x1,m[3],lerp(x1,x2,EASE.outCubic(t)),m[3],m[4],2);
+      if(t>=1) txt(x,m[2],(x1+x2)/2,m[3]-10,SD.mut,9.5,700); });
+    var zoom=EASE.inOut(seg(p,.55,.75));
+    if(zoom>0){ var zx=lerp(o.w*.62,o.w*.5,zoom), zy=lerp(164,118,zoom);
+      var zr=lerp(16,Math.min(o.w*.42,150),zoom);
+      x.save(); x.beginPath(); x.arc(zx,zy,zr*.62,0,7);
+      x.fillStyle="rgba(8,14,34,.96)"; x.fill();
+      x.strokeStyle=SD.amber; x.lineWidth=2.6; x.stroke(); x.clip();
+      txt(x,"JWT",zx,zy-zr*.34,SD.amber,12,800);
+      var parts=[["header","alg: RS256",SD.cyan],
+                 ["payload","sub · exp · roles",SD.green],
+                 ["signature","موقّع بمفتاح IdP",SD.pink]];
+      parts.forEach(function(pt,i){ var t=EASE.outBack(seg(p,.68+i*.08,.82+i*.08));
+        if(t<=0)return; var y=zy-zr*.10+i*zr*.30;
+        x.save(); x.translate(zx,y); x.scale(Math.max(.01,t),Math.max(.01,t));
+        sdNode(o,0,0,zr*1.05,26,pt[0],pt[1],pt[2],1); x.restore(); });
+      x.restore();
+      ln(x,zx+zr*.44,zy+zr*.44,zx+zr*.72,zy+zr*.72,SD.amber,5); }
+    sdFoot(o,zoom>.5?"التوكن نفسه يحمل الهوية والصلاحيات والتوقيع":
+      "تسلسل SSO: خمس رسائل ثم توكن واحد",SD.amber);
+  }); };
+
+RD.sdRoadmap=function(el){ var o=RC(el),x=o.x;
+  var miles=[["Linux",SD.cyan],["Git",SD.amber],["Docker",SD.blue],
+    ["Kubernetes",SD.violet],["Cloud",SD.green],["SRE",SD.pink]];
+  return addTicker(el,function(now){ var p=ph(now,12,0.75); sdStage(o);
+    sdTitle(o,"طريق متعرج بمعالم: خارطة طريق مهنية");
+    var pts=miles.map(function(m,i){ return [o.w*(.09+.164*i),
+      122+Math.sin(i*1.65)*42]; });
+    x.save(); x.lineCap="round"; x.lineJoin="round";
+    x.strokeStyle="rgba(147,167,196,.35)"; x.lineWidth=13;
+    x.beginPath(); x.moveTo(pts[0][0],pts[0][1]);
+    for(var i=1;i<pts.length;i++){ var mx=(pts[i-1][0]+pts[i][0])/2;
+      x.bezierCurveTo(mx,pts[i-1][1],mx,pts[i][1],pts[i][0],pts[i][1]); }
+    x.stroke();
+    x.strokeStyle="rgba(232,242,255,.75)"; x.lineWidth=2;
+    x.setLineDash([8,9]); x.stroke(); x.restore();
+    var trav=EASE.inOut(seg(p,.04,.9))*(miles.length-1);
+    miles.forEach(function(m,i){ var done=trav>=i-.02, here=Math.abs(trav-i)<.4;
+      ln(x,pts[i][0],pts[i][1],pts[i][0],pts[i][1]-30,done?m[1]:SD.mut,2.4);
+      x.save(); x.fillStyle=done?m[1]:"rgba(147,167,196,.4)";
+      x.beginPath(); x.moveTo(pts[i][0],pts[i][1]-30);
+      x.lineTo(pts[i][0]+17,pts[i][1]-24);
+      x.lineTo(pts[i][0],pts[i][1]-18); x.closePath(); x.fill(); x.restore();
+      sdDot(o,pts[i][0],pts[i][1],here?13:10,m[1],done?"✓":"",here?1:(done?1:0));
+      txt(x,m[0],pts[i][0],pts[i][1]+26,done?SD.ink:SD.mut,10,800); });
+    var head=polyPt(pts,clamp(trav/(miles.length-1),0,1));
+    x.save(); x.shadowColor=SD.cyan; x.shadowBlur=16; x.fillStyle="#fff";
+    x.beginPath(); x.arc(head[0],head[1],6,0,7); x.fill(); x.restore();
+    var pct=Math.round(trav/(miles.length-1)*100);
+    sdChip(o,o.w*.86,44,pct+"%",pct>=100?SD.green:SD.cyan);
+    sdFoot(o,pct>=100?"وصلت — المعالم صارت مهارات مثبتة":
+      "معلم واحد في كل مرة، والطريق يُقاس بالتقدم",SD.cyan);
+  }); };
+
 /* [demo, family, arabic, english, stack, when, spec, code] */
 var REF=[
 ["donutMorph","diagrams","دونات تتحول بين مجموعتين","Morphing Donut Chart","SVG / D3.js","نسب تتغير بين ربعين أو فئتين دون قفز","7s ping-pong · arc tween · legend synced","arcTween interpolates angles; legend % follows"],
@@ -11544,7 +11989,21 @@ var REF=[
 ["sdWS","sysdesign","WebSockets والقناة الدائمة","WebSockets vs Polling","Canvas / Realtime","شات وإشعارات وأسعار حية دون طلبات متكررة","7s loop · two-way chips · heartbeat pulse","one open socket, server pushes; polling wastes requests"],
 ["sdEvent","sysdesign","المعمارية المدفوعة بالأحداث","Event-Driven Architecture","Canvas / Bus","فك ارتباط الخدمات: حدث واحد ومستهلكون مستقلون","8s loop · broadcast to consumers · new one joins","producer emits once; consumers react independently"],
 ["sdPixelSort","sysdesign","محاكاة Pixel Sort","Pixel Sort Simulation","Canvas / Glitch Art","فن Glitch خوارزمي من فرز البكسلات بسطوعها","7s ping-pong · threshold sweep · columns sort","sort pixels by brightness within each column"],
-["sdHanoi","sysdesign","محاكاة برج هانوي","Tower of Hanoi","Canvas / Recursion","تصوير الاستدعاء الذاتي وعدد الحركات الأمثل","13s loop · 15 optimal moves · disks arc peg to peg","solve(n) = solve(n-1) + move + solve(n-1)"]
+["sdHanoi","sysdesign","محاكاة برج هانوي","Tower of Hanoi","Canvas / Recursion","تصوير الاستدعاء الذاتي وعدد الحركات الأمثل","13s loop · 15 optimal moves · disks arc peg to peg","solve(n) = solve(n-1) + move + solve(n-1)"],
+["sdJourney","sysdesign","رحلة نقطة على مسار منقّط","Dotted-Path Request Journey","Canvas / SVG","شرح رحلة طلب عبر محطات متتابعة دون فقرة نص","9s loop · dotted bezier · glowing head + trail · station checks","dot travels dotted path; each station lights and checks"],
+["sdMiniGrid","sysdesign","شبكة مخططات مصغّرة وكاميرا","Mini-Diagram Grid Camera","Canvas / Grid","عرض منظومة مفاهيم كاملة ثم التركيز على واحد","12s loop · 6 live cells · camera zoom visits each","grid of mini diagrams; focus frame zooms cell to cell"],
+["sdMesh","sysdesign","نمو روابط الرسم الكامل","Complete Graph Growth","Canvas / Math","إظهار انفجار التعقيد مع نمو عدد الخدمات","11s loop · 3→11 nodes · live edge counter n(n-1)/2","add node, draw all its edges, counter explodes"],
+["sdEmbed","sysdesign","هندسة Embeddings والعناقيد","Embedding Geometry — IVF/HNSW","Canvas / Vector DB","شرح البحث الدلالي والفهارس المتجهية بصرياً","10s loop · clusters + ellipses · query ring · top-5 links","query point, search nearest cells, link top-k neighbours"],
+["sdAttn","sysdesign","مصفوفة انتباه مقنّعة وKV Cache","Masked Attention + KV Cache","Canvas / LLM","شرح Transformer وضغط الذاكرة في الاستدلال","10s loop · staircase mask wave · KV bars shrink to %","causal mask lights row by row; GQA/MLA shrink KV"],
+["sdLVM","sysdesign","طبقات LVM تتجمع","LVM Layers Assembly","Canvas / Linux","شرح التخزين المرن: أقراص وبركة وأحجام","9s loop · PV blocks fly into VG pool · LVs pop out","PV disks merge into VG; LV volumes carved freely"],
+["sdGPU","sysdesign","مقطع GPU بطبقاته","GPU Cross-Section","Canvas / Hardware","شرح لماذا GPU سريع في التوازي والذاكرة","8s loop · SM core wave · HBM packets · L2 bar","cores pulse in waves; HBM stacks feed the die"],
+["sdOrchChoreo","sysdesign","Orchestration مقابل Choreography","Orchestration vs Choreography","Canvas / Split","قرار تنسيق الخدمات: قائد مركزي أم أحداث","10s loop · hub spokes sequential vs event bus reactions","orchestrator commands in order; services react to bus"],
+["sdMetro","sysdesign","خط مترو حياة طلب LLM","LLM Request Metro Line","Canvas / LLM","تتبع طلب من Enter حتى بث الرد محطة محطة","11s loop · vertical line · train dot · token chips","stations light as request travels; decode emits tokens"],
+["sdSplitAgent","sysdesign","شاشة منقسمة: LLM مقابل Agent","Split Screen — LLM vs Agent","Canvas / Agents","إقناع بأن الوكيل يفعل لا يصف فقط","11s loop · same incident · text typing vs actions checked","LLM types advice; agent diagnoses, fixes, verifies"],
+["sdMCP","sysdesign","مكعبات MCP تتكدس","MCP Isometric Cube Stack","Canvas / MCP","شرح انتشار الأدوات عبر بروتوكول موحد","11s loop · iso cubes drop and stack · tool counter","each tool cube lands on the stack; host connects once"],
+["sdAudit","sysdesign","أثر تدقيق جنائي","Forensic Audit Trail","Canvas / CloudTrail","شرح سجلات التدقيق وكشف الفاعل بعد الحادث","11s loop · 3 agent trails · log rows reveal suspect","trails converge to log; delete row names the agent"],
+["sdTokenZoom","sysdesign","تكبير داخل التوكن SSO","Token Zoom — SSO Sequence","Canvas / Auth","شرح SSO ثم تفكيك JWT من الداخل","12s loop · sequence arrows · magnifier opens JWT parts","sequence plays, lens zooms token into 3 signed parts"],
+["sdRoadmap","sysdesign","طريق متعرج بمعالم مهنية","Winding Roadmap Milestones","Canvas / Career","خارطة تعلم أو مسار مهني بمعالم متتابعة","12s loop · winding road · flags check · progress %","traveller follows road; each milestone flag checks"],
 ];
 var FAM_LABEL={diagrams:"مخططات",flows:"تدفقات",designs:"تصميم",workflows:"وركفلو",sysdesign:"System Design"};
 var REF_GRID={diagrams:"#gridDiagrams",flows:"#gridFlows",
