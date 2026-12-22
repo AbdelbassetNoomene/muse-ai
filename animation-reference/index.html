@@ -675,8 +675,8 @@ button,input,select,textarea{font-family:var(--font-cairo)}
 .ex-code,.code-box{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 @media (max-width:720px){body{line-height:1.7}.hero h1{line-height:1.45}}
 /* ===== system design section: navy stage cards ===== */
-.card[data-fam="sysdesign"] .demo,.card[data-fam="algo"] .demo{background:#0a1128}
-.card[data-fam="sysdesign"] .replay{width:44px;height:44px;min-height:44px;
+.card[data-fam="sysdesign"] .demo,.card[data-fam="algo"] .demo,.card[data-demo^="se"] .demo{background:#0a1128}
+.card[data-fam="sysdesign"] .replay,.card[data-demo^="se"] .replay{width:44px;height:44px;min-height:44px;
   background:rgba(10,17,40,.85);border-color:rgba(125,211,252,.55);color:#7dd3fc}
 /* featured real-3D system-design scene: server city + cinematic tour */
 .sd3d{position:relative;border-radius:22px;overflow:hidden;margin:0 0 26px;
@@ -810,12 +810,12 @@ document.body.classList.add("reduced");}catch(e){}</script>
 <header class="hero wrap">
   <div class="hero-deco" id="heroDeco" aria-hidden="true"></div>
   <h1>مرجعك الحي لكل ما يُبنى ويُعرض <span class="grad">بالذكاء الاصطناعي</span></h1>
-  <p class="lead">مرجع واحد منظم في ثمانية أقسام: أنيميشن 3D والتفكيك بمختبر متقدم فيه عشرة أجسام حقيقية تُفكَّك مكوّناتها المسمّاة وتُركَّب قطعةً قطعة، أنيميشن الواجهات بمعرضه الحي، ثم المخططات والتدفقات وخطوط الأنابيب والتصميم ووركفلو الوكلاء والأتمتة، وقسم System Design المتحرك باثنين وخمسين مخططاً حياً في ست مجموعات تتصدرها ثمانية أمثلة 3D حقيقية قابلة للاختيار والتدوير والتقريب بجولات كاميرا سينمائية لموازنة الحمل والتخزين المؤقت وKubernetes ونظرية CAP وأنماط Joyatres من رحلات منقّطة وEmbeddings ووكلاء وأنماط Cookthecode من Karaoke وواجهات محاكاة وميزان JWT وخطافات أخطاء، وقسم خوارزميات وألعاب فيه بومة تشرح الفرز والبحث وألعاب قابلة للعب بجانب كودها وفن ASCII ورياضيات توليدية وسباق ترتيب ومتاهة BFS ووكيل Reinforcement Learning يتعلم حياً. الأمثلة مكشوفة ومشغّلة دائماً في حلقات سلسة لا نهائية — كل بطاقة تخبرك متى تُستعمل وبأي أداة ومواصفة حركة، وفيها زرّ ينسخ طلباً جاهزاً ترسله لأي وكيل برمجة.</p>
+  <p class="lead">مرجع واحد منظم في ثمانية أقسام: أنيميشن 3D والتفكيك بمختبر متقدم فيه عشرة أجسام حقيقية تُفكَّك مكوّناتها المسمّاة وتُركَّب قطعةً قطعة، أنيميشن الواجهات بمعرضه الحي، ثم المخططات والتدفقات وخطوط الأنابيب والتصميم ووركفلو الوكلاء والأتمتة، وقسم System Design المتحرك باثنين وخمسين مخططاً حياً في ست مجموعات تتصدرها ثمانية أمثلة 3D حقيقية قابلة للاختيار والتدوير والتقريب بجولات كاميرا سينمائية لموازنة الحمل والتخزين المؤقت وKubernetes ونظرية CAP وأنماط Joyatres من رحلات منقّطة وEmbeddings ووكلاء وأنماط Cookthecode من Karaoke وواجهات محاكاة وميزان JWT وخطافات أخطاء، وقسم خوارزميات وألعاب فيه بومة تشرح الفرز والبحث وألعاب قابلة للعب بجانب كودها وفن ASCII ورياضيات توليدية وسباق ترتيب ومتاهة BFS ووكيل Reinforcement Learning يتعلم حياً، زائد أنماط مستوحاة من Syntax Edge: سيارة مسطحة تشرح SOLID وOOP عبر لوحات متتابعة، خلايا بتات للتحويلات الثنائي والثماني والسداسي عشري وSet وClear وToggle وعدّ البتات وXOR يلغي الأزواج، علاقات جداول واحد لواحد وواحد لكثير وكثير لكثير بجدول وصل، وDELETE مقابل TRUNCATE مقابل DROP على نفس الجدول، وفخاخ تعقيد زمني وFast Power مقابل Loop. الأمثلة مكشوفة ومشغّلة دائماً في حلقات سلسة لا نهائية — كل بطاقة تخبرك متى تُستعمل وبأي أداة ومواصفة حركة، وفيها زرّ ينسخ طلباً جاهزاً ترسله لأي وكيل برمجة.</p>
   <div class="stats">
-    <div class="stat"><b class="en" id="statCount">180</b> مثالاً حياً في حلقة دائمة</div>
+    <div class="stat"><b class="en" id="statCount">190</b> مثالاً حياً في حلقة دائمة</div>
     <div class="stat"><b class="en">8</b> أقسام منظمة</div>
     <div class="stat"><b class="en">10</b> نماذج تفكيك 3D متقدمة</div>
-    <div class="stat"><b class="en">103</b> مخططاً وتدفقاً وتصميماً ووركفلو وSystem Design وخوارزميات وألعاب</div>
+    <div class="stat"><b class="en">113</b> مخططاً وتدفقاً وتصميماً ووركفلو وSystem Design وخوارزميات وألعاب</div>
     <div class="stat">مستوحى من <a href="https://github.com/yuzhang-ai/web-animation-skill" target="_blank" rel="noopener" class="en">web-animation-skill</a></div>
   </div>
   <div class="cta-row">
@@ -931,7 +931,7 @@ document.body.classList.add("reduced");}catch(e){}</script>
 
 <section class="wrap ref-sec" id="diagrams" data-fam="diagrams">
   <div class="sec-head"><h2 data-num="03">المخططات</h2><span class="en">Diagrams · live &amp; looping</span></div>
-  <p class="sec-sub">مخططات حية لا صور ثابتة: قيم تتحول، مسارات تُتتبَّع، وطبقات تتبادل الحزم. كل مثال يعمل في حلقة سلسة داخل بطاقته — انسخ طلبه وسيُبنى في موقعك بنفس الروح.</p>
+  <p class="sec-sub">مخططات حية لا صور ثابتة: قيم تتحول، مسارات تُتتبَّع، وطبقات تتبادل الحزم، زائد أنماط Syntax Edge لقواعد البيانات: علاقات جداول واحد لواحد وواحد لكثير وكثير لكثير بجدول وصل، وDELETE مقابل TRUNCATE مقابل DROP على نفس الجدول. كل مثال يعمل في حلقة سلسة داخل بطاقته — انسخ طلبه وسيُبنى في موقعك بنفس الروح.</p>
   <div class="grid ref-grid" id="gridDiagrams"></div>
 </section>
 
@@ -943,7 +943,7 @@ document.body.classList.add("reduced");}catch(e){}</script>
 
 <section class="wrap ref-sec" id="designs" data-fam="designs">
   <div class="sec-head"><h2 data-num="05">التصميم</h2><span class="en">Designs · components &amp; systems</span></div>
-  <p class="sec-sub">مكونات واجهة بمستوى احترافي: أبطال، أزرار CTA بحالاتها، إضاءات حدود، بطاقات أسعار، أنظمة ألوان فاتح/داكن بتباين محسوب، ومسطرة مسافات وخطوط. بروح مراجع التصميم والثنائيات الخمس.</p>
+  <p class="sec-sub">مكونات واجهة بمستوى احترافي: أبطال، أزرار CTA بحالاتها، إضاءات حدود، بطاقات أسعار، أنظمة ألوان فاتح/داكن بتباين محسوب، ومسطرة مسافات وخطوط، زائد مبادئ تصميم البرمجيات باستعارة سيارة أصلية على طريقة Syntax Edge: SOLID بخمس لوحات وOOP من المخطط إلى الأعمدة الأربعة. بروح مراجع التصميم والثنائيات الخمس.</p>
   <div class="grid ref-grid" id="gridDesigns"></div>
 </section>
 
@@ -996,8 +996,8 @@ document.body.classList.add("reduced");}catch(e){}</script>
 </section>
 
 <section class="wrap ref-sec" id="algo" data-fam="algo">
-  <div class="sec-head"><h2 data-num="08">الخوارزميات والألعاب والفن التوليدي</h2><span class="en">Algorithms, Playable Games &amp; Generative Art · 17 live demos</span></div>
-  <p class="sec-sub">أنماط شرح خوارزمي مستوحاة من ريلز البرمجة التعليمية، كلها أصلية: بومة مرشدة تشرح Bubble Sort وBinary Search خطوة خطوة، أربع ألعاب 2D مصغرة قابلة للعب فعلاً بجانب كودها — Snake وBreakout وFlappy وسباق مسارات، انقر «العب» وجرّب باللمس أو الأسهم — فن ASCII في طرفية يظهر حرفاً حرفاً من مطر Matrix إلى بومة حروف، رسوم رياضية توليدية من دوائر Fourier و150 بندولاً وPhyllotaxis وSpirograph ووردة Wireframe ثلاثية الإسقاط، وسباق خوارزميات ترتيب ومتاهة BFS وشبكة Reinforcement Learning تتعلم أمامك. انسخ طلب أي بطاقة وسيُبنى في موقعك بنفس الروح.</p>
+  <div class="sec-head"><h2 data-num="08">الخوارزميات والألعاب والفن التوليدي</h2><span class="en">Algorithms, Playable Games &amp; Generative Art · 23 live demos</span></div>
+  <p class="sec-sub">أنماط شرح خوارزمي مستوحاة من ريلز البرمجة التعليمية، كلها أصلية: بومة مرشدة تشرح Bubble Sort وBinary Search خطوة خطوة، أربع ألعاب 2D مصغرة قابلة للعب فعلاً بجانب كودها — Snake وBreakout وFlappy وسباق مسارات، انقر «العب» وجرّب باللمس أو الأسهم — فن ASCII في طرفية يظهر حرفاً حرفاً من مطر Matrix إلى بومة حروف، رسوم رياضية توليدية من دوائر Fourier و150 بندولاً وPhyllotaxis وSpirograph ووردة Wireframe ثلاثية الإسقاط، وسباق خوارزميات ترتيب ومتاهة BFS وشبكة Reinforcement Learning تتعلم أمامك، زائد أنماط Syntax Edge: خلايا بتات للتحويلات وSet وClear وToggle وعدّ البتات بـn &amp;= n-1 وXOR يلغي الأزواج، وفخاخ تعقيد زمني تخدع العين، وFast Power يسبق Loop إلى 3¹³. انسخ طلب أي بطاقة وسيُبنى في موقعك بنفس الروح.</p>
   <div class="grid ref-grid" id="gridAlgo"></div>
 </section>
 
@@ -13294,6 +13294,474 @@ RD.rlGrid=function(el){ var o=RC(el),x=o.x;
   },true);
 };
 
+
+/* ---------- Syntax Edge-inspired patterns (original drawings) ----------
+   Dark infographic panels, a flat car metaphor for SOLID/OOP, bit cells,
+   table relations and complexity traps. Inspired by the pattern family of
+   educational coding reels; every drawing and wording here is original. */
+var SE={neon:"#e8ff47",panel:"rgba(13,24,54,.92)"};
+function seCyc(p,n){ var f=clamp(p,0,0.9999)*n,i=Math.floor(f); return [i,f-i]; }
+function seDots(o,idx,n,color){ var x=o.x;
+  for(var i=0;i<n;i++){ x.beginPath();
+    x.arc(18+i*13,17,i===idx?4.4:3,0,7);
+    x.fillStyle=i===idx?(color||SE.neon):"rgba(147,167,196,.45)"; x.fill(); } }
+function sePanel(o,badge,title,desc,color){
+  var x=o.x,y=o.h-48;
+  rr(x,12,y,o.w-24,38,12); x.fillStyle=SE.panel; x.fill();
+  x.strokeStyle=color; x.lineWidth=1.6; x.stroke();
+  x.beginPath(); x.arc(36,y+19,13,0,7); x.fillStyle=color; x.fill();
+  txt(x,badge,36,y+19,"#0a1128",12,800);
+  txt(x,title,(o.w+44)/2,y+12,SD.ink,12,800);
+  txt(x,desc,(o.w+44)/2,y+28,SD.mut,10.5,600); }
+function seBit(x,cx,cy,s,val,color,state){
+  rr(x,cx-s/2,cy-s/2,s,s,7);
+  x.fillStyle=state===1?color:(state===3?"rgba(251,113,133,.16)":"rgba(22,41,79,.9)");
+  x.fill();
+  x.strokeStyle=state===2?SE.neon:(state===1?color:"rgba(125,211,252,.4)");
+  x.lineWidth=state===2?2.6:1.4; x.stroke();
+  txt(x,String(val),cx,cy,state===1?"#0a1128":(state===3?"#fb7185":SD.mut),
+      Math.round(s*0.52),800); }
+function seCar(x,cx,cy,s,color,now,glow){
+  /* flat original side-view car; cy = ground line */
+  x.save(); x.translate(cx,cy); x.scale(s,s);
+  ln(x,-104,2,104,2,"rgba(125,211,252,.35)",2,[10,8]);
+  var bob=REDUCED?0:Math.sin(now/260)*1.1;
+  x.translate(0,bob);
+  /* cabin */
+  x.beginPath();
+  x.moveTo(-52,-46); x.quadraticCurveTo(-38,-72,-12,-74);
+  x.lineTo(22,-74); x.quadraticCurveTo(46,-72,58,-46); x.closePath();
+  x.fillStyle=color; x.fill();
+  x.beginPath();
+  x.moveTo(-44,-48); x.quadraticCurveTo(-34,-66,-14,-67); x.lineTo(-4,-67);
+  x.lineTo(-4,-48); x.closePath(); x.fillStyle="#bfe9ff"; x.fill();
+  x.beginPath();
+  x.moveTo(2,-67); x.lineTo(20,-67); x.quadraticCurveTo(38,-65,48,-48);
+  x.lineTo(2,-48); x.closePath(); x.fillStyle="#bfe9ff"; x.fill();
+  /* body */
+  rr(x,-86,-50,172,34,13); x.fillStyle=color; x.fill();
+  rr(x,-86,-50,172,12,6); x.fillStyle="rgba(255,255,255,.22)"; x.fill();
+  /* headlight + beam */
+  x.beginPath(); x.arc(80,-36,5,0,7); x.fillStyle=SE.neon; x.fill();
+  x.beginPath(); x.moveTo(84,-38); x.lineTo(112,-30); x.lineTo(112,-20);
+  x.lineTo(84,-32); x.closePath();
+  x.fillStyle="rgba(232,255,71,.16)"; x.fill();
+  txt(x,"◂",-78,-36,"#fb7185",11,800);
+  /* door handle */
+  ln(x,-2,-38,14,-38,"rgba(10,17,40,.55)",3);
+  /* wheels */
+  [-52,52].forEach(function(wx){
+    x.beginPath(); x.arc(wx,-14,15,0,7); x.fillStyle="#0b1220"; x.fill();
+    x.strokeStyle="#334155"; x.lineWidth=3; x.stroke();
+    x.save(); x.translate(wx,-14);
+    x.rotate(REDUCED?0.6:now/300);
+    x.strokeStyle="#cbd5e1"; x.lineWidth=3; x.lineCap="round";
+    for(var i=0;i<3;i++){ var a=i*Math.PI*2/3;
+      x.beginPath(); x.moveTo(0,0);
+      x.lineTo(Math.cos(a)*10,Math.sin(a)*10); x.stroke(); }
+    x.restore();
+    x.beginPath(); x.arc(wx,-14,3.4,0,7); x.fillStyle=SE.neon; x.fill();
+  });
+  /* highlighted part */
+  if(glow){
+    var pts={engine:[62,-40],turbo:[38,-58],battery:[0,-30],
+             wheel:[8,-56],plug:[88,-58],lock:[-30,-40],pedal:[30,-26]};
+    var pt=pts[glow]||[0,-40];
+    x.save(); x.shadowColor=SE.neon; x.shadowBlur=16;
+    x.beginPath(); x.arc(pt[0],pt[1],15,0,7);
+    x.strokeStyle=SE.neon; x.lineWidth=2.6; x.stroke(); x.restore();
+    if(glow==="engine") txt(x,"⚙",pt[0],pt[1],SE.neon,15,800);
+    if(glow==="battery") txt(x,"▮▮",pt[0],pt[1],SE.neon,10,800);
+    if(glow==="wheel"){ x.beginPath(); x.arc(pt[0],pt[1],8,0,7);
+      x.strokeStyle=SE.neon; x.lineWidth=2.4; x.stroke();
+      ln(x,pt[0]-8,pt[1],pt[0]+8,pt[1],SE.neon,2.2); }
+    if(glow==="lock"){ rr(x,pt[0]-6,pt[1]-1,12,10,2.5);
+      x.fillStyle=SE.neon; x.fill();
+      x.beginPath(); x.arc(pt[0],pt[1]-1,5,Math.PI,0);
+      x.strokeStyle=SE.neon; x.lineWidth=2.4; x.stroke();
+      x.beginPath(); x.arc(pt[0],pt[1]+4,2,0,7);
+      x.fillStyle="#0a1128"; x.fill(); }
+    if(glow==="turbo") txt(x,"✦",pt[0],pt[1],SE.neon,15,800);
+    if(glow==="plug") txt(x,"⇄",pt[0],pt[1],SE.neon,14,800);
+    if(glow==="pedal") txt(x,"▼",pt[0],pt[1],SE.neon,11,800);
+  }
+  x.restore(); }
+function seTable(o,cx,cy,w,title,color,rows,alpha,filled){
+  var x=o.x,rh=15,hh=19,th=hh+rows*rh;
+  x.save(); if(alpha!=null) x.globalAlpha=alpha;
+  rr(x,cx-w/2,cy-th/2,w,th,9);
+  x.fillStyle="rgba(13,24,54,.94)"; x.fill();
+  x.strokeStyle=color; x.lineWidth=1.7; x.stroke();
+  rr(x,cx-w/2,cy-th/2,w,hh,9); x.fillStyle=color; x.fill();
+  x.fillRect(cx-w/2,cy-th/2+hh-9,w,9);
+  txt(x,title,cx,cy-th/2+hh/2,"#0a1128",10.5,800);
+  var fillN=filled==null?rows:filled;
+  for(var i=0;i<rows;i++){ var ry=cy-th/2+hh+i*rh+rh/2;
+    if(i>0) ln(x,cx-w/2+5,ry-rh/2,cx+w/2-5,ry-rh/2,
+               "rgba(125,211,252,.22)",1);
+    if(i<fillN){
+      x.beginPath(); x.arc(cx-w/2+13,ry,3,0,7);
+      x.fillStyle=color; x.fill();
+      ln(x,cx-w/2+22,ry,cx+w/2-12-(i%2)*16,ry,"rgba(147,167,196,.55)",3);
+    }
+  }
+  x.restore();
+  return th; }
+
+/* SOLID through one car, five panels */
+RD.seSolid=function(el){ var o=RC(el),x=o.x;
+  var P=[
+   ["S","مسؤولية واحدة","المحرك يقود فقط — لا يطبخ ولا يركن",SD.cyan,"engine"],
+   ["O","مفتوح للإضافة، مغلق للتعديل","ركّب Turbo جديداً دون فتح المحرك",SD.violet,"turbo"],
+   ["L","البديل يصلح مكان الأصل","سيارة كهربائية مكان البنزين: نفس القيادة",SD.green,"battery"],
+   ["I","واجهات صغيرة متخصصة","السائق يحتاج مقوداً فقط، لا كل الأزرار",SD.amber,"wheel"],
+   ["D","اعتمد على التجريد لا التفصيل","السيارة تطلب «محركاً» أيّاً كان نوعه",SD.pink,"plug"]];
+  return addTicker(el,function(now){ var p=ph(now,15,.1);
+    sdStage(o); sdTitle(o,"SOLID بسيارة واحدة: خمس لوحات");
+    var c=seCyc(p,5),i=c[0],f=c[1],cur=P[i];
+    var slide=EASE.outCubic(seg(f,0,.18));
+    var carColor=i===2?SD.green:"#38bdf8";
+    seCar(x,o.w/2+(1-slide)*36,o.h-66,Math.min(1.05,o.w/360),carColor,now,cur[4]);
+    if(i===1){ var drop=EASE.outBack(seg(f,.15,.45));
+      if(drop>0.02){ x.save(); x.translate(o.w/2+62,44+(1-drop)*-26);
+        x.scale(drop,drop); sdChip(o,0,0,"+ Turbo جديد",SD.violet);
+        x.restore(); } }
+    if(i===2) sdChip(o,o.w/2+78,42,"EV ⇄ بنزين",SD.green);
+    if(i===4) sdChip(o,o.w/2+72,42,"Engine «interface»",SD.pink);
+    seDots(o,i,5,cur[3]);
+    sePanel(o,cur[0],cur[1],cur[2],cur[3]);
+  }); };
+/* OOP pillars through the same car */
+RD.seOop=function(el){ var o=RC(el),x=o.x;
+  var P=[
+   ["◧","Class ← Objects","مخطط واحد يصنع سيارات بألوان مختلفة",SD.cyan],
+   ["⬣","Encapsulation — التغليف","المحرك مخفي تحت الغطاء، تصل له بالدواسة",SD.violet],
+   ["↑","Inheritance — الوراثة","SUV ترث السيارة وتضيف دفعاً رباعياً",SD.green],
+   ["♪","Polymorphism — تعدد الأشكال","start() واحدة: هدير بنزين أو صمت كهرباء",SD.amber],
+   ["◐","Abstraction — التجريد","تضغط الدواسة ولا تعرف حقن الوقود",SD.pink]];
+  return addTicker(el,function(now){ var p=ph(now,15,.35);
+    sdStage(o); sdTitle(o,"OOP بسيارة واحدة: من المخطط للأعمدة الأربعة");
+    var c=seCyc(p,5),i=c[0],f=c[1],cur=P[i];
+    if(i===0){
+      sdNode(o,64,84,96,74,"class Car","color · speed",SD.cyan,1);
+      txt(x,"start()",64,116,SD.mut,10,700);
+      var pop=EASE.outBack(seg(f,.2,.55));
+      if(pop>0.02){
+        seCar(x,o.w*0.58,o.h-78,0.62*pop,"#38bdf8",now,null);
+        seCar(x,o.w*0.82,o.h-78,0.62*pop,"#f472b6",now,null);
+        arrowTo(x,116,72,o.w*0.58-52,72,SD.cyan,2);
+        arrowTo(x,116,96,o.w*0.82-52,96,SD.pink,2);
+        txt(x,"new Car()",o.w*0.7,44,SE.neon,11,800);
+      }
+    }else if(i===2){
+      seCar(x,o.w*0.34,o.h-72,0.72,"#38bdf8",now,null);
+      txt(x,"Car",o.w*0.34,52,SD.cyan,11.5,800);
+      arrowTo(x,o.w*0.47,84,o.w*0.60,84,SD.green,2.6);
+      txt(x,"extends",o.w*0.535,68,SD.green,10.5,800);
+      var big=EASE.outBack(seg(f,.1,.4));
+      seCar(x,o.w*0.79,o.h-66,0.95*Math.max(.2,big),"#34d399",now,null);
+      txt(x,"SUV + 4×4",o.w*0.79,44,SD.green,11.5,800);
+    }else if(i===3){
+      seCar(x,o.w*0.30,o.h-76,0.66,"#38bdf8",now,null);
+      seCar(x,o.w*0.72,o.h-76,0.66,"#34d399",now,null);
+      sdChip(o,o.w/2,44,"start()",SD.amber);
+      for(var k=0;k<3;k++){ var rr2=10+k*9+((now/90)%9);
+        x.beginPath(); x.arc(o.w*0.30+58,66,rr2,-.7,.7);
+        x.strokeStyle="rgba(251,191,36,"+(0.8-k*0.22)+")";
+        x.lineWidth=2.2; x.stroke(); }
+      txt(x,"هدير!",o.w*0.30,42,SD.amber,11,800);
+      txt(x,"صمت…",o.w*0.72,42,SD.green,11,800);
+    }else{
+      seCar(x,o.w/2,o.h-66,Math.min(1.05,o.w/360),
+            i===1?"#a78bfa":"#f472b6",now,i===1?"lock":"pedal");
+      if(i===1) sdChip(o,o.w/2-84,44,"private engine",SD.violet);
+      if(i===4) sdChip(o,o.w/2+80,44,"pressPedal()",SD.pink);
+    }
+    seDots(o,i,5,cur[3]);
+    sePanel(o,cur[0],cur[1],cur[2],cur[3]);
+  }); };
+/* binary -> octal / hex by grouping bit cells */
+RD.seBitConvert=function(el){ var o=RC(el),x=o.x;
+  var bits=[1,0,1,1,0,1,0,1,1]; /* 363 */
+  return addTicker(el,function(now){ var p=ph(now,12,.15);
+    sdStage(o);
+    var hex=p>=0.5, f=hex?(p-0.5)*2:p*2;
+    sdTitle(o,hex?"ثنائي ← سداسي عشري: جمّع أربعاً أربعاً"
+                 :"ثنائي ← ثماني: جمّع ثلاثاً ثلاثاً");
+    var s=Math.min(34,(o.w-70)/9),x0=o.w/2-s*4.5,cy=72;
+    var groups=hex?[[0,0],[1,4],[5,8]]:[[0,2],[3,5],[6,8]];
+    var digits=hex?["1","6","B"]:["5","5","3"];
+    var gCols=[SD.cyan,SD.violet,SD.amber];
+    groups.forEach(function(g,gi){
+      var on=seg(f,0.08+gi*0.2,0.3+gi*0.2);
+      if(on>0){ var gx=x0+g[0]*s,gw=(g[1]-g[0]+1)*s;
+        rr(x,gx+1,cy-s/2-9,gw-2,s+18,11);
+        x.strokeStyle=gCols[gi]; x.lineWidth=2;
+        x.globalAlpha=on; x.stroke(); x.globalAlpha=1;
+        txt(x,digits[gi],gx+gw/2,cy+s/2+24,gCols[gi],19,800);
+      }
+    });
+    bits.forEach(function(b,i){
+      var gi=groups.findIndex(function(g){return i>=g[0]&&i<=g[1];});
+      var lit=f>0.08+gi*0.2;
+      seBit(x,x0+i*s+s/2,cy,s-5,b,lit?gCols[gi]:SD.blue,lit&&b?1:0);
+    });
+    var done=seg(f,0.72,0.9);
+    if(done>0){ x.save(); x.globalAlpha=done;
+      sdChip(o,o.w/2,o.h-34,hex?"101101011₂ = 0x16B = 363"
+                                 :"101101011₂ = 553₈ = 363",
+             hex?SD.violet:SD.cyan); x.restore(); }
+    else sdFoot(o,"ابدأ التجميع من اليمين دائماً");
+    seDots(o,hex?1:0,2,SD.cyan);
+  }); };
+/* set / clear / toggle / check one bit with a mask row */
+RD.seBitOps=function(el){ var o=RC(el),x=o.x;
+  var base=[1,0,1,0,0,1,1,0]; /* 166, bit7..bit0 */
+  var OPS=[
+   ["Set","x |= (1 << 3)","اشعل البت 3 مهما كان",3,1,SD.green],
+   ["Clear","x &= ~(1 << 5)","أطفئ البت 5 واترك الباقي",5,0,SD.red],
+   ["Toggle","x ^= (1 << 1)","اقلب البت 1: 1 تصير 0",1,0,SD.amber],
+   ["Check","(x >> 7) & 1","اسأل: هل البت 7 مشتعل؟ نعم",7,1,SD.cyan]];
+  return addTicker(el,function(now){ var p=ph(now,12,.2);
+    sdStage(o); sdTitle(o,"عمليات البتات: قناع واحد يلمس بتاً واحداً");
+    var c=seCyc(p,4),op=OPS[c[0]],f=c[1];
+    var s=Math.min(34,(o.w-96)/8),x0=o.w/2-s*4+16;
+    var targetIdx=7-op[3];
+    var applied=seg(f,0.38,0.55);
+    base.forEach(function(b,i){
+      var isT=i===targetIdx;
+      var val=isT&&applied>0.5?op[4]:b;
+      seBit(x,x0+i*s+s/2,64,s-5,val,op[5],
+            isT?(applied>0.5&&val?1:2):(val?1:0));
+      txt(x,String(7-i),x0+i*s+s/2,40,isT?SE.neon:SD.mut,10,800);
+    });
+    txt(x,"bit",x0-16,40,SD.mut,9.5,700,"right");
+    /* mask row slides in */
+    var mIn=EASE.outCubic(seg(f,0.08,0.34));
+    if(mIn>0){ x.save(); x.globalAlpha=mIn;
+      for(var i=0;i<8;i++){
+        var mv=i===targetIdx?1:0;
+        seBit(x,x0+i*s+s/2,64+s+16+(1-mIn)*14,s-9,mv,op[5],mv?1:0);
+      }
+      txt(x,"mask",x0-16,64+s+16,SD.mut,9.5,700,"right");
+      x.restore(); }
+    if(applied>0&&applied<1)
+      packet(x,[[x0+targetIdx*s+s/2,64+s+8],[x0+targetIdx*s+s/2,64]],
+             applied,SE.neon,5.5);
+    seDots(o,c[0],4,op[5]);
+    sePanel(o,op[0].charAt(0),op[0]+" — "+op[1],op[2],op[5]);
+  }); };
+/* count set bits: n &= n-1 eats the lowest 1 each step */
+RD.seBitCount=function(el){ var o=RC(el),x=o.x;
+  var steps=[181,180,176,160,128,0];
+  function bitsOf(n){ var a=[]; for(var i=7;i>=0;i--) a.push((n>>i)&1); return a; }
+  return addTicker(el,function(now){ var p=ph(now,11,.25);
+    sdStage(o); sdTitle(o,"عدّ البتات المشتعلة: n &= n - 1");
+    var c=seCyc(p,6),i=c[0],f=c[1];
+    var n=steps[i],bits=bitsOf(n);
+    var s=Math.min(32,(o.w-140)/8),x0=o.w/2-s*4-26,cy=78;
+    var lowest=-1;
+    for(var k=7;k>=0;k--) if(bits[k]){ lowest=k; break; }
+    bits.forEach(function(b,j){
+      var dying=j===lowest&&i<5;
+      var dim=dying?seg(f,0.45,0.8):0;
+      x.save(); x.globalAlpha=1-dim*0.75;
+      seBit(x,x0+j*s+s/2,cy,s-5,b,SD.cyan,b?1:0);
+      x.restore();
+      if(dying&&f>0.3) sdCross(x,x0+j*s+s/2,cy,9,SD.red);
+    });
+    txt(x,"n = "+n,o.w/2-26,44,SD.ink,13,800);
+    if(i<5) txt(x,"n - 1 = "+(n-1),o.w/2-26,cy+s/2+18,SD.mut,11,700);
+    else txt(x,"n = 0 — انتهى العدّ",o.w/2-26,cy+s/2+18,SD.green,11.5,800);
+    /* counter */
+    var cx2=o.w-52;
+    x.beginPath(); x.arc(cx2,cy,27,0,7);
+    x.fillStyle="rgba(52,211,153,.14)"; x.fill();
+    x.strokeStyle=SD.green; x.lineWidth=2.2; x.stroke();
+    txt(x,String(i),cx2,cy-6,SD.green,22,800);
+    txt(x,"بتات",cx2,cy+14,SD.mut,10,700);
+    seDots(o,Math.min(i,4),5,SD.green);
+    sdFoot(o,i<5?"كل خطوة تمحو أدنى 1 — الخطوات = عدد الواحدات فقط"
+                :"181 فيه خمس واحدات، فخمس خطوات لا ثماني",
+           i<5?SD.mut:SD.green);
+  }); };
+/* XOR: pairs cancel, the loner survives */
+RD.seXorPairs=function(el){ var o=RC(el),x=o.x;
+  var A=[4,7,2,7,4,9,2],acc=[4,3,1,6,2,11,9];
+  var pairOf={3:1,4:0,6:2};
+  return addTicker(el,function(now){ var p=ph(now,11,.3);
+    sdStage(o); sdTitle(o,"XOR يلغي الأزواج ويترك الوحيد");
+    var step=Math.min(6,Math.floor(seg(p,0.04,0.88)*7));
+    var s=Math.min(42,(o.w-70)/7),x0=o.w/2-s*3.5,cy=72;
+    A.forEach(function(v,i){
+      var seen=i<=step;
+      var cancelled=pairOf[i]!=null&&step>=i;
+      var firstGone=Object.keys(pairOf).some(function(k){
+        return pairOf[k]===i&&step>=Number(k); });
+      var dead=cancelled||firstGone;
+      var isCur=i===step;
+      x.save(); x.globalAlpha=!seen?0.35:(dead?0.32:1);
+      rr(x,x0+i*s+3,cy-21,s-6,42,10);
+      x.fillStyle=isCur?"rgba(232,255,71,.16)":"rgba(22,41,79,.92)";
+      x.fill();
+      x.strokeStyle=isCur?SE.neon:SD.line;
+      x.lineWidth=isCur?2.6:1.5; x.stroke();
+      txt(x,String(v),x0+i*s+s/2,cy,dead?SD.mut:SD.ink,16,800);
+      x.restore();
+      if(dead&&seen) sdCross(x,x0+i*s+s/2,cy,11,SD.red);
+      if(i>0&&seen) txt(x,"⊕",x0+i*s,cy,SD.violet,13,800);
+    });
+    var curAcc=step>=0?acc[step]:0;
+    sdChip(o,o.w/2,cy+48,"acc = "+curAcc+(step===6?"  ← الوحيد بلا زوج":""),
+           step===6?SD.green:SD.violet);
+    if(step===6) checkBadge(x,o.w/2+118,cy+48,10,SD.green);
+    sdFoot(o,"a ⊕ a = 0 و a ⊕ 0 = a — بلا ذاكرة إضافية O(1)");
+  }); };
+/* table relations 1-1, 1-N, M-N with junction */
+RD.seTableRel=function(el){ var o=RC(el),x=o.x;
+  var P=[["1 — 1","واحد لواحد","مستخدم واحد له ملف واحد، والعكس"],
+         ["1 — N","واحد لكثير","كاتب واحد وكتب كثيرة تحمل مفتاحه"],
+         ["M — N","كثير لكثير","جدول وصل بين الطلاب والمقررات"]];
+  return addTicker(el,function(now){ var p=ph(now,15,.2);
+    sdStage(o); sdTitle(o,"علاقات الجداول: من يملك المفتاح؟");
+    var c=seCyc(p,3),i=c[0],f=c[1];
+    var cy=88,travel=seg(f,0.15,0.8);
+    if(i===0){
+      sdWire(x,o.w*0.36,cy,o.w*0.64,cy,SD.cyan,.9);
+      seTable(o,o.w*0.24,cy,104,"users",SD.cyan,3);
+      seTable(o,o.w*0.76,cy,104,"profiles",SD.violet,3);
+      txt(x,"1",o.w*0.40,cy-13,SE.neon,13,800);
+      txt(x,"1",o.w*0.60,cy-13,SE.neon,13,800);
+      packet(x,[[o.w*0.36,cy],[o.w*0.64,cy]],travel,SE.neon,5.5);
+    }else if(i===1){
+      var ys=[52,88,124];
+      ys.forEach(function(y,k){
+        sdWire(x,o.w*0.36,cy,o.w*0.62,y,SD.green,.85);
+        seTable(o,o.w*0.76,y,104,"book "+(k+1),SD.green,1);
+      });
+      seTable(o,o.w*0.24,cy,104,"authors",SD.cyan,3);
+      txt(x,"1",o.w*0.40,cy-13,SE.neon,13,800);
+      txt(x,"N",o.w*0.58,cy-13,SE.neon,13,800);
+      var lane=Math.floor(travel*2.999);
+      packet(x,[[o.w*0.36,cy],[o.w*0.62,ys[lane]]],
+             (travel*3)%1,SE.neon,5.5);
+    }else{
+      sdWire(x,o.w*0.30,cy,o.w*0.42,cy,SD.amber,.9);
+      sdWire(x,o.w*0.58,cy,o.w*0.70,cy,SD.amber,.9);
+      seTable(o,o.w*0.18,cy,92,"students",SD.cyan,3);
+      var pop=EASE.outBack(seg(f,0.05,0.3));
+      x.save(); x.translate(o.w/2,cy); x.scale(Math.max(.2,pop),Math.max(.2,pop));
+      x.translate(-o.w/2,-cy);
+      seTable(o,o.w/2,cy,104,"enrollments",SD.amber,3);
+      x.restore();
+      seTable(o,o.w*0.82,cy,92,"courses",SD.violet,3);
+      txt(x,"1—N",o.w*0.36,cy-14,SE.neon,11,800);
+      txt(x,"N—1",o.w*0.64,cy-14,SE.neon,11,800);
+      packet(x,[[o.w*0.30,cy],[o.w*0.70,cy]],travel,SE.neon,5.5);
+    }
+    seDots(o,i,3,SD.cyan);
+    sePanel(o,P[i][0].charAt(0),P[i][0]+" · "+P[i][1],P[i][2],
+            [SD.cyan,SD.green,SD.amber][i]);
+  }); };
+/* DELETE vs TRUNCATE vs DROP on the same table */
+RD.seDeleteDrop=function(el){ var o=RC(el),x=o.x;
+  var COLS=[
+   ["DELETE","صفوف تختفي واحداً واحداً — WHERE وتراجع ممكن","WHERE ✓",SD.amber],
+   ["TRUNCATE","كل الصفوف دفعة واحدة والعدّاد يصفَّر","الهيكل يبقى",SD.cyan],
+   ["DROP","الجدول نفسه يزول: لا صفوف ولا هيكل","لا هيكل ✕",SD.red]];
+  return addTicker(el,function(now){ var p=ph(now,12,.3);
+    sdStage(o); sdTitle(o,"DELETE مقابل TRUNCATE مقابل DROP");
+    var c=seCyc(p,3),active=c[0],f=c[1];
+    COLS.forEach(function(col,i){
+      var cx=o.w*(0.19+i*0.31),cy=86;
+      var mine=i===active, done=i<active;
+      var prog=mine?seg(f,0.12,0.75):(done?1:0);
+      if(i===2&&prog>0.55){
+        /* crumbling outline */
+        x.save(); x.globalAlpha=1-seg(prog,0.55,1);
+        x.setLineDash([5,5]);
+        rr(x,cx-46,cy-34,92,68,9);
+        x.strokeStyle=SD.red; x.lineWidth=2; x.stroke();
+        x.setLineDash([]); x.restore();
+        txt(x,"✕",cx,cy,SD.red,26,800);
+      }else{
+        var rowsLeft=i===0?Math.round(3*(1-prog)):(i===1?(prog>0.4?0:3):3);
+        seTable(o,cx,cy,92,"orders",col[3],3,null,Math.max(rowsLeft,0));
+        if(rowsLeft===0&&i<2)
+          txt(x,"فارغ",cx,cy+16,SD.mut,10.5,700);
+        if(i===0&&mine&&prog>0&&prog<1)
+          txt(x,"WHERE id=…",cx,cy-48,SD.amber,9.5,700);
+      }
+      txt(x,col[0],cx,42,mine?SE.neon:SD.mut,12.5,800);
+      if(mine||done)
+        txt(x,col[2],cx,o.h-30,col[3],10,700);
+      if(done) checkBadge(x,cx+40,42,8,col[3]);
+    });
+    seDots(o,active,3,SD.amber);
+    sdFoot(o,COLS[active][1],COLS[active][3]);
+  }); };
+/* complexity traps: looks slow / looks fast */
+RD.seComplexity=function(el){ var o=RC(el),x=o.x;
+  var P=[
+   ["for (…)  for (…)","حلقتان متتاليتان لا متداخلتان","O(2n) = O(n)","ليست O(n²)!",SD.green,0.16],
+   ["while (n > 1)  n /= 2","كل خطوة ترمي النصف","O(log n)","1024 ← 10 خطوات فقط",SD.cyan,0.05],
+   ["for (…)  arr.includes(x)","بحث مخفي داخل الحلقة","O(n²)","includes نفسها حلقة!",SD.red,0.96]];
+  return addTicker(el,function(now){ var p=ph(now,13,.4);
+    sdStage(o); sdTitle(o,"فخاخ التعقيد الزمني: لا تحكم من الشكل");
+    var c=seCyc(p,3),i=c[0],f=c[1],cur=P[i];
+    /* code chip */
+    rr(x,16,40,o.w*0.52,44,11);
+    x.fillStyle="rgba(7,13,32,.94)"; x.fill();
+    x.strokeStyle=cur[4]; x.lineWidth=1.7; x.stroke();
+    x.font="700 12px ui-monospace,Menlo,monospace";
+    x.textAlign="center"; x.textBaseline="middle";
+    x.fillStyle="#a5f3fc"; x.fillText(cur[0],16+o.w*0.26,62);
+    txt(x,cur[1],16+o.w*0.26,100,SD.mut,11,700);
+    /* operations bar at n=1024 */
+    var grow=EASE.outCubic(seg(f,0.1,0.6));
+    txt(x,"عمليات n=1024",o.w*0.755,48,SD.mut,10,700);
+    sdBar(x,o.w*0.615,60,o.w*0.28,13,cur[5]*grow,cur[4]);
+    var ops=i===0?2048:(i===1?10:1048576);
+    txt(x,String(Math.round(ops*grow)).replace(/\B(?=(\d{3})+(?!\d))/g,","),
+        o.w*0.755,90,cur[4],15,800);
+    /* verdict */
+    var pop=EASE.outBack(seg(f,0.45,0.7));
+    if(pop>0.02){ x.save();
+      x.translate(o.w/2,126); x.scale(pop,pop);
+      sdChip(o,0,0,cur[2]+"  —  "+cur[3],cur[4]);
+      x.restore(); }
+    seDots(o,i,3,cur[4]);
+    sdFoot(o,"احسب كم مرة يُنفَّذ الجسم فعلاً، لا كم حلقة ترى");
+  }); };
+/* fast power vs loop: 3^13 */
+RD.seFastPower=function(el){ var o=RC(el),x=o.x;
+  return addTicker(el,function(now){ var p=ph(now,11,.35);
+    sdStage(o); sdTitle(o,"Fast Power مقابل Loop: احسب 3¹³");
+    var loopN=Math.min(13,Math.floor(seg(p,0.05,0.9)*14));
+    var fastN=Math.min(7,Math.floor(seg(p,0.05,0.52)*8));
+    /* exponent bits 1101 */
+    var bits=[1,1,0,1],labels=["3⁸","3⁴","3²","3¹"];
+    bits.forEach(function(b,i){
+      var cx=o.w/2-66+i*44;
+      var lit=fastN>i*1.6;
+      seBit(x,cx,46,26,b,SD.violet,lit&&b?1:0);
+      txt(x,labels[i],cx,72,b?SD.violet:SD.mut,10.5,800);
+    });
+    txt(x,"13 = 1101₂",54,46,SD.mut,11,800);
+    /* loop lane */
+    txt(x,"Loop ×13",52,102,SD.amber,11.5,800);
+    sdBar(x,96,96,o.w-150,11,loopN/13,SD.amber);
+    txt(x,loopN+" / 13 ضرب",o.w-52,116,SD.amber,10.5,700);
+    /* fast lane */
+    txt(x,"Fast ×7",52,132,SD.green,11.5,800);
+    sdBar(x,96,126,o.w-150,11,fastN/7,SD.green);
+    txt(x,fastN+" / 7 ضرب",o.w-52,146,SD.green,10.5,700);
+    if(fastN>=7){ checkBadge(x,o.w-118,132,9,SD.green);
+      txt(x,"1,594,323 ✓ أولاً",o.w*0.42,146,SD.green,11.5,800); }
+    if(loopN>=13) txt(x,"نفس الناتج… متأخراً",o.w*0.42,116,SD.mut,10.5,700);
+    sdFoot(o,"ربّع كل مرة، واضرب فقط حيث البت 1 — O(log n) بدل O(n)");
+  }); };
+
 var REF=[
 ["donutMorph","diagrams","دونات تتحول بين مجموعتين","Morphing Donut Chart","SVG / D3.js","نسب تتغير بين ربعين أو فئتين دون قفز","7s ping-pong · arc tween · legend synced","arcTween interpolates angles; legend % follows"],
 ["barsLine","diagrams","أعمدة وخط اتجاه حي","Live Bars + Trend Line","Canvas / ECharts","مبيعات شهرية تقارن بين فترتين","8s ping-pong · grid + points","bar height = lerp(A[i],B[i],ease(t)); line on top"],
@@ -13390,6 +13858,16 @@ var REF=[
 ["sortRace","algo","سباق خوارزميات الترتيب","Sorting Algorithms Race","Canvas / Algorithms","مقارنة سرعة Bubble وInsertion وSelection وQuick","11s loop · same data · progress %","four sorts race; Quick finishes first"],
 ["bfsMaze","algo","متاهة BFS وأقصر طريق","BFS Maze Shortest Path","Canvas / Graph","بحث بالعرض ينتشر كموجة حتى الهدف","12s loop · frontier wave · path traced","BFS visits by distance; parent links give path"],
 ["rlGrid","algo","شبكة Reinforcement Learning","RL Gridworld Q-Learning","Canvas / AI","وكيل يتعلم الطريق للمكافأة بالتجربة والخطأ","live Q-learning · epsilon-greedy · heat arrows","Q updated by reward; arrows show best action"],
+["seSolid","designs","SOLID بسيارة واحدة: خمس لوحات","SOLID Car Metaphor Panels","Canvas / OOP Design","شرح مبادئ SOLID الخمسة باستعارة واحدة لا تُنسى","15s loop · 5 panels · part glows per principle","one flat car; engine/turbo/battery/wheel/plug light in turn"],
+["seOop","designs","OOP بسيارة: من Class للأعمدة الأربعة","OOP Car Pillars","Canvas / OOP Design","تعليم التغليف والوراثة وتعدد الأشكال والتجريد بمثال واحد","15s loop · blueprint→objects · 4 pillar panels","class spawns cars; lock, extends, start() sounds, pedal"],
+["seTableRel","diagrams","علاقات الجداول وجدول الوصل","Table Relations 1-1, 1-N, M-N","Canvas / SQL","تصميم قاعدة بيانات: أين يعيش المفتاح الأجنبي","15s loop · 3 relation panels · packet travels","1-1 pair, 1-N fan-out, M-N junction table pops in"],
+["seDeleteDrop","diagrams","DELETE مقابل TRUNCATE مقابل DROP","DELETE vs TRUNCATE vs DROP","Canvas / SQL","اختيار أمر الحذف الصحيح دون كارثة في الإنتاج","12s loop · same table · rows vs structure fate","rows fade one by one, all at once, or table crumbles"],
+["seBitConvert","algo","خلايا بتات: ثنائي لثماني وسداسي عشري","Bit Cells — Binary to Octal/Hex","Canvas / Bits","تحويلات الأنظمة العددية بالتجميع من اليمين","12s loop · triples then quads · digits drop","group bits by 3 for octal, by 4 for hex; 363 both ways"],
+["seBitOps","algo","Set وClear وToggle وCheck بقناع","Bit Ops with Mask Row","Canvas / Bits","لمس بت واحد دون إفساد بقية البتات","12s loop · mask slides in · target bit flips","x|=(1<<k), x&=~(1<<k), x^=(1<<k), (x>>k)&1"],
+["seBitCount","algo","عدّ البتات بـn &= n - 1","Count Set Bits — Kernighan","Canvas / Bits","عدّ الواحدات بخطوات بعددها فقط لا بعرض الكلمة","11s loop · lowest 1 erased each step · counter","each n &= n-1 clears the lowest set bit; 181 needs 5"],
+["seXorPairs","algo","XOR يلغي الأزواج ويترك الوحيد","XOR Cancels Pairs","Canvas / Bits","إيجاد العنصر الوحيد بلا ذاكرة إضافية","11s loop · accumulator updates · pairs crossed out","a^a=0, a^0=a; fold the array, loner survives"],
+["seComplexity","algo","فخاخ التعقيد الزمني","Time Complexity Traps","Canvas / Big-O","قراءة التعقيد من التنفيذ الفعلي لا من شكل الكود","13s loop · 3 traps · ops counter at n=1024","sequential loops O(n), halving O(log n), includes O(n^2)"],
+["seFastPower","algo","Fast Power يسبق Loop إلى 3¹³","Fast Power vs Loop","Canvas / Math","الأسّ بالتربيع: ضربات بعدد بتات الأسّ","11s loop · exponent bits 1101 · twin progress lanes","square each step, multiply where bit=1; 7 vs 13 mults"],
 ];
 var FAM_LABEL={diagrams:"مخططات",flows:"تدفقات",designs:"تصميم",workflows:"وركفلو",sysdesign:"System Design",algo:"خوارزميات وألعاب"};
 var REF_GRID={diagrams:"#gridDiagrams",flows:"#gridFlows",
